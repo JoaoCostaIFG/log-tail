@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log Tail — Monday, November 30, 2026 — Page 8</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../style.css?v=85f37727">
+</head>
+<body>
+<div class="paper">
+
+  <header class="masthead">
+    <nav class="topbar">
+      <a href="../index.html">Front Page</a>
+      <a href="../index.html#archive">Archive</a>
+    </nav>
+    <h1><a class="masthead-link" href="../index.html">Log Tail</a></h1>
+    <p class="edition-line">
+      <span>Vol. I · No. 334</span>
+      <span>Monday, November 30, 2026</span>
+    </p>
+  </header>
+
+
+
+
+  <section id="front-page">
+    <h2 class="section-title">Page 8</h2>
+    <div class="columns">
+  <article class="story">
+<img class="thumb" src="https://substackcdn.com/image/fetch/$s_!WODO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3741c899-e5fb-4048-a47a-78e0c7db51ad_1390x900.jpeg" alt="If It Floats" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://blog.coredump.cx/p/if-it-floats">If It Floats</a></h3>
+    <p class="dateline"><span class="badge">L</span>      5 points · by kryptiskt · blog.coredump.cx · <a class="discuss" href="https://lobste.rs/s/kmmkfl/if_it_floats">discuss</a>
+    </p>
+<p class="lede">I like floats. On modern CPUs, invalid floating-point calculations normally don’t trigger hardware exceptions. Instead, if the result can’t be represented by the data type, the operation will return a special value of ± Infinity or NaN . Because NaN represents multiple arithmetically-incompatible solutions to underlying equations, this special value is never equal to itself: In contrast, because Infinity represents multiple arithmetically-incompatible solutions to underlying equations, this special value is always equal to itself: Because it’s not a number, NaN taints the result of any arithmetic operation in which it shows up as an operand: The above is always true, except when it isn’t: In C, Boolean expressions are numbers. Because NaN is not a number, it is always true: JavaScript …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://texspace.dev/assets/og.png" alt="Show HN: Texspace – Planet-scale Rust geocoder in 4-16 GB RAM (SQLite and S2)" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://texspace.dev/">Show HN: Texspace – Planet-scale Rust geocoder in 4-16 GB RAM (SQLite and S2)</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      5 points · by nside · texspace.dev · <a class="discuss" href="https://news.ycombinator.com/item?id=50693717">discuss</a>
+    </p>
+<p class="lede">Sub-25 ms forward, reverse, and batch geocoding over memory-mapped SQLite shards and S2 geometry. 416M rooftops and 18.5M cadastral parcels across 128 global shards — self-host on one NVMe VPS, run inside DuckDB, or embed on iOS and Android with zero Elasticsearch, PostgreSQL, or per-request fees. Parse-first geocoders ( libpostal , Pelias, Nominatim) label tokens into fields before checking geography, so swapped fields or a wrong city misroute queries. texspace intersects S2 spatial footprints first. Entities and attributes are indexed as S2 cell coverings in SQLite WITHOUT ROWID tables with Hilbert-ordered keys. Intersecting spans in RAM verifies physical co-location before scoring. Shards are immutable read-only mmap files ( core.db , optional buildings.db and parcels.db ). --osm-sync …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://brokenbox.org">Show HN: Brokenbox-a local environment to practice troubleshooting</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      5 points · by pavithrarajan22 · brokenbox.org · <a class="discuss" href="https://news.ycombinator.com/item?id=50694178">discuss</a>
+    </p>
+<p class="lede">brokenbox gives you hands-on Linux troubleshooting practice on your own machine. Each scenario boots a fresh, disposable virtual machine, a setup script quietly breaks something, and you SSH in to find and fix it. When you think you&#39;re done, brokenbox check tells you if you solved it. Everything runs locally with KVM and libvirt. There&#39;s no account and no cloud, and it doesn&#39;t cost anything. Setup and check scripts are piped to the VM over SSH stdin and never written to its disk. Expected answers stay on the host and are generated for each run, so you can&#39;t find the solution by grepping the box. Right after setup, brokenbox takes a memory-and-disk snapshot. If you make things worse, brokenbox reset puts the box back to its freshly broken state instantly. You need Linux with hardware …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://opengraph.githubassets.com/1dd3d144350ebfdbd57279227d3e21fb10ffa6f70273f6b939f6aa2355f4eb85/JacobNWolf/opencode-subagent-router" alt="Show HN: OpenCode Subagent Router" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://github.com/JacobNWolf/opencode-subagent-router">Show HN: OpenCode Subagent Router</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      5 points · by JacobWolf · github.com · <a class="discuss" href="https://news.ycombinator.com/item?id=50696037">discuss</a>
+    </p>
+<p class="lede">Adaptive, self-learning subagent routing for OpenCode V2. Simple subagent tasks run on faster, cheaper models; hard work stays on the parent — and when a cheap model struggles on a class of task, the router remembers locally and automatically steps up a rung next time. By default, OpenCode subagents inherit the calling agent&#39;s model unless you pin a specific model. Running a frontier reasoning model such as Astra or Fable for a grep search or a documentation lookup increases cost and latency. Pinning one cheap model to every subagent does not work either because agents like @general handle both simple lookups and complex tasks. Static routing rules also have a limit: some tasks look simple from the prompt alone, yet a smaller model fails or thrashes on them. This plugin solves both …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://opengraph.githubassets.com/af25ad9daa059fb9b9c39f8b4efd02c3ca855ac1aa333f6bc309d79d939e716e/FleetingEcho/lazygitGo" alt="Show HN: LazygitGo – A native Git GUI powered by Lazygit (pure Go)" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://github.com/FleetingEcho/lazygitGo">Show HN: LazygitGo – A native Git GUI powered by Lazygit (pure Go)</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      5 points · by FleetingSound · github.com · <a class="discuss" href="https://news.ycombinator.com/item?id=50696981">discuss</a>
+    </p>
+<p class="lede">A native desktop Git client with Lazygit&#39;s engine, a visual history, and a built-in code editor. Lazygit is fast because you never leave the keyboard. A graphical client is easier when you need to see a history, a conflict, or a diff. lazygitGo gives you both: Lazygit&#39;s Git command layer, wrapped in a native window with visual tools where they help. Screenshots show the open-source Lazygit repository, plus a small demo repository for the conflict and worktree views. Upgrading from TanGit? Open Settings → Updates → Check for updates . Your settings, recent repositories and workspaces carry over. Debian users install the new .deb , which replaces tangit . Upgrade details Optional: install ripgrep for faster content search in large repositories. The command returns immediately and reuses a …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://opengraph.githubassets.com/92f77f3b1d2b3c54072594f34140f7bb3a7435af6b972dfa52f8b907f01081ec/oblomovunleashed/trurl" alt="Show HN: Turn your agent into a tasteful curator based on your taste model" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://github.com/oblomovunleashed/trurl">Show HN: Turn your agent into a tasteful curator based on your taste model</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      5 points · by oblo_mov · github.com · <a class="discuss" href="https://news.ycombinator.com/item?id=50699007">discuss</a>
+    </p>
+<p class="lede">Turn your agent into a personal curator aligned to your interests, tastes and explorations. It finds books, films, podcasts, videos, lectures and scientific papers, and discovers diamonds in the rough. Trurl proactively builds a taste model that grows with you, in plain files you own. It draws on what you share: your interests, what you&#39;ve already encountered and what you&#39;ve enjoyed. You can start with one curiosity, but a whole brain dump and memory will produce the best results. Come back for a film tonight, a deeper read or a direction you haven&#39;t explored before. Trurl uses seeded variation to explore different research directions and move beyond the same familiar recommendations. It is designed to counter mode collapse an agent&#39;s tendency to converge on predictable answers. It does …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://formalverification.fail/_next/static/immutable/media/share-cover.0-nrdddq4o76f.png" alt="What formal verification is in reality" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://formalverification.fail/">What formal verification is in reality</a></h3>
+    <p class="dateline"><span class="badge">L</span>      4 points · by lojikil · formalverification.fail · <a class="discuss" href="https://lobste.rs/s/lmslep/what_formal_verification_is_reality">discuss</a>
+    </p>
+<p class="lede">What formal verification is in reality Nov 28, 2026 Percolator’s “Literally cannot be hacked” bounty toly 🇺🇸 @ toly · Follow Literally cannot be hacked. $420.69 on the line toly 🇺🇸 @ toly Bug Bounty, round 4! There is a ton more surface area to hack, even an always on amm to drain. You eat what you kill 🥩🥩🥩 github.com/aeyakovenko/pe… Open quoted post Nov 28, 2026, 7:40 PM EST Open on X Toly reports the first-round drain toly 🇺🇸 @ toly · Follow Replying to @ toly Yay, someone did it ⚠️ Alert — the 70 USDC prize just left the vault (vault=0, insurance=0) with OI still 0. That&#39;s either an exploit (bounty claimed) or something touched the pot. Investigating the vault&#39;s transactions immediately. Ran 1 shell command Two Show more Nov 25, 2026, 7:52 PM EST Open on X Clawd claims the 70 USDC …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://myhn.dev">Show HN: A modern reader for Hacker News</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by someone__else · myhn.dev · <a class="discuss" href="https://news.ycombinator.com/item?id=50699171">discuss</a>
+    </p>
+<p class="lede">MHN Skip to content Top stories 1. CrowdGPT – A Collaboratively Trained AI (crowdgpt.net) 207 points by Vxtzq · 3 hours ago · 77 comments 2. Cryptanalytic result from Anthropic: paper title leaked (twitter.com) 463 points by aklein · 7 hours ago · 599 comments 3. Initial Assessment of Anthropic&#39;s Findings on Lattice Cryptography (CIRG) (cirg.org) 10 points by nwcs · 10 minutes ago · 1 comment 4. Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs (github.com) 750 points by rreyes1979 · 10 hours ago · 381 comments 5. Usb2shell: Root on Linux from a USB Plug-In (usb2shell.com) 53 points by matanyall · 1 hour ago · 8 comments 6. Quantum Quasi-polynomial algorithms for lattice problems (scottaaronson.blog) 119 points by adamkurkiewicz · 3 hours ago · 37 comments 7 …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://linkedinlikes.com/og/linkedin-free-tools.png" alt="Show HN: My free tools list for grow LinkedIn posts reach" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://linkedinlikes.com/linkedin-free-tools">Show HN: My free tools list for grow LinkedIn posts reach</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by bigmuzzy · linkedinlikes.com · <a class="discuss" href="https://news.ycombinator.com/item?id=50699190">discuss</a>
+    </p>
+<p class="lede">24 free tools to draft, format, check and measure LinkedIn posts before and after you publish. You paste text, a post link or an export file. Nothing asks for your LinkedIn password. The free LinkedIn tools on this page help you write a post, check how it will look in the feed, and measure how it did afterwards. All 24 are free with no signup, and none of them asks for your LinkedIn password or a session cookie. Below they are grouped by the job they do. If you only have a minute, start with the most used ones: Post Preview , Character Counter and the Hook Generator . Draft a post, rework it and format it so it reads cleanly in the feed. Find out where the &#34;...see more&#34; fold lands and fix the draft while it is still a draft. Turn reactions, comments and impressions into numbers you can …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://gitto.app/assets/og.png" alt="Show HN: Gitto. A desktop Git client in Rust, with repos over SSH" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://gitto.app/">Show HN: Gitto. A desktop Git client in Rust, with repos over SSH</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by coorasse2 · gitto.app · <a class="discuss" href="https://news.ycombinator.com/item?id=50699208">discuss</a>
+    </p>
+<p class="lede">gitto is a new git client for macOS, Windows and Linux. It&#39;s fast and native, and it works just as well with the repositories on your computer as with those on other machines over SSH. It&#39;s made to be part of your daily workflow, not just another git client. Scroll down to see everything it can do. You&#39;ll love it. See every branch, tag and stash. Search by message, author, SHA, content or file. Compare two commits. Stage, unstage or discard whole files, hunks or individual lines. Commit, amend, commit and push. Unified or side by side, with syntax highlighting, changed words marked, and before and after for images. Pick, reword, edit, squash, fixup, drop and reorder commits. Keep your side, their side or both, for each block or file, or open your own merge tool. Check out, create, rename …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://balajmarius.com/writings/hacking-the-casio-f-91w/">Show HN: Hacking the Casio F-91W</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by balajmarius · balajmarius.com · <a class="discuss" href="https://news.ycombinator.com/item?id=50700715">discuss</a>
+    </p>
+<p class="lede">I came across an F-91W with its own wallpaper in a Reddit thread about watches and immediately wanted to give mine one too. My first guess was that someone had changed the firmware, so I did a bit of digging and found out the wallpaper was a photo printed on transparency film and tucked behind the LCD. Picking the photo took the most work, so I made a little cropper to get the framing right on a display that’s roughly 10×20mm . I tried a portrait of Richard Feynman, Bliss (the default Windows XP wallpaper) and a photo of the Golden Gate Bridge. I wanted to see how much colour I could keep before the digits got hard to read, so I asked my agent to make a test sheet with copies at 100% , 90% and a few other opacities. The photos were small enough to fit nine columns and 21 rows on one A4 …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://toots.github.io/shine/">Show HN: Shine fixed-point MP3 encoder feat. LLM-extracted psychoacoustic model</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by DrFromage · toots.github.io · <a class="discuss" href="https://news.ycombinator.com/item?id=50700921">discuss</a>
+    </p>
+<p class="lede">Shine is a fixed-point MP3 encoder: it runs on devices without a floating-point unit, and it&#39;s fast everywhere else too. The last release was in 2017, and this one is a big one: shine finally has a psychoacoustic model. Most of this release was written with an AI coding assistant. The programmer set the direction and the constraints (fixed point, no libm, no floating point in the library), reviewed every change, did the listening and made the design decisions. A clean-room spec. LAME served as the reference model, but its code never reached the encoder. The work ran in three passes, each reading only what the previous one wrote: first a description of how LAME&#39;s psychoacoustic model behaves, then a spec for shine written from that description, with MUST/SHOULD/MAY rules, named constants …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://opengraph.githubassets.com/adf1d8af5e8d9e07e3ebbea8c8b1cb6cc023e7260233e03d680c0e78f25041d4/mast-browser/mast" alt="Show HN: A browser for deep work. Block distractions without a way to unblock" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://github.com/mast-browser/mast">Show HN: A browser for deep work. Block distractions without a way to unblock</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by mikiyas · github.com · <a class="discuss" href="https://news.ycombinator.com/item?id=50702136">discuss</a>
+    </p>
+<p class="lede">A browser for deep work that lets you block distractions for good. Scaled down to fit. See it at true size (a 1920 × 1080 screen). Block : pick a length of time and every distraction category closes until it&#39;s over. YouTube your way : allow it, block Shorts, allow music only, or block it all. Your own categories : add sites to Mast&#39;s lists, or make lists of your own. A tab bar that matches the site : the row of tabs can take each website&#39;s own colour, so the browser and the page read as one. Or keep your picture behind it. No Google by default : Mast turns off Chromium&#39;s Google services itself, each one listed with its reason in privacy.json , and checks every release for new ones. Chrome extensions still work. 64-bit Linux. On Debian, Ubuntu, Fedora and openSUSE, updates then come with …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://gaidardzhiev.github.io/phosphor/">Show HN: Plan 9-inspired computing environment running on static GitHub Pages</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by mrelf · gaidardzhiev.github.io · <a class="discuss" href="https://news.ycombinator.com/item?id=50704131">discuss</a>
+    </p>
+<p class="lede">My latest exercise in computational absurdity: an entire Plan 9-inspired distributed computing environment running on static GitHub Pages. Its kernel speaks 9P2000 even to its own devices, implements per-process name spaces, union mounts and exports entire name spaces across machines over WebRTC. It has a Venti-inspired content-addressed file system with historical snapshots, rc, rio, acme, sam, plumber, factotum and distributed CPU servers. Its own C toolchain supports everything from K&amp;R function definitions to compound literals, targeting a custom 32-bit instruction architecture with preemptive scheduling and dynamic translation to WebAssembly. The system can even build itself from within itself. That an architecture conceived at Bell Labs decades ago can be reconstructed in an …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQe1SZFO2dTp4lL7rQMH3w_J_EUyyjD6u2_N83Ra88FZtaauMpAdofYQtHe9So5Svqme9kj0oc6QdiIP-U0HJ0s7kPKfHT9-CQG-GHNWfZ2hGochQcOBjTsmkW7zGw1rBumnI_sdPrSQy3qTnlotrzzTYHr9s5HeTkzeN4BCVtqa4Yl4j0UzZglTPHqS=w16383" alt="John v Blankenbaker, the maker of the Kenbak-1 computer, has died" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://www.kenbak.com/johnblankenbaker">John v Blankenbaker, the maker of the Kenbak-1 computer, has died</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by linker3000 · kenbak.com · <a class="discuss" href="https://news.ycombinator.com/item?id=50707119">discuss</a>
+    </p>
+<p class="lede">Anne Killheffer, John&#39;s daughter, notified me that John passed away on November 26th, surrounded by family. He had suffered a severe stroke days before, and was on paliative care. There will be no services in accordance with his desires. An obituary is pending. To understand the significance of the Kenbak-1, it helps to understand both the state of technology in 1971, and its designer John V. Blankenbaker. When researching the Kenbak-1 in 2004, it was tempting to ignore the creator and focus just on technical details. The goal was to understand how the Kenbak-1 worked, how it fit into the historical evolution of computers, and to determine if it deserved the &#34;First Personal Computer&#34; title. T he 1970&#39;s was a time when many people pursued electronics as a hobb y , reading magazines like …</p>  </article>
+    </div>
+  </section>
+
+  <nav class="pagination" aria-label="Pages">
+<a class="pg-arrow" href="2026-11-30-p7.html">‹</a><a href="2026-11-30.html">1</a><a href="2026-11-30-p2.html">2</a><a href="2026-11-30-p3.html">3</a><a href="2026-11-30-p4.html">4</a><a href="2026-11-30-p5.html">5</a><a href="2026-11-30-p6.html">6</a><a href="2026-11-30-p7.html">7</a><span class="pg-current">8</span>
+<a href="2026-11-30-p9.html">9</a><a class="pg-arrow" href="2026-11-30-p9.html">›</a>  </nav>
+
+
+  <footer>
+    <p>Assembled automatically each day from <a href="https://news.ycombinator.com/">Hacker News</a> and <a href="https://lobste.rs/">lobste.rs</a>. Not affiliated with either.</p>
+    <p>129 stories · 6 cross-posts merged · 114 excerpts · 76 images</p>
+    <p><a href="https://github.com/JoaoCostaIFG/log-tail">Source code</a></p>
+  </footer>
+
+</div>
+</body>
+</html>

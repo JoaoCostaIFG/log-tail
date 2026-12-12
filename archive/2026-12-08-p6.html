@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log Tail — Tuesday, December 8, 2026 — Page 6</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../style.css?v=85f37727">
+</head>
+<body>
+<div class="paper">
+
+  <header class="masthead">
+    <nav class="topbar">
+      <a href="../index.html">Front Page</a>
+      <a href="../index.html#archive">Archive</a>
+    </nav>
+    <h1><a class="masthead-link" href="../index.html">Log Tail</a></h1>
+    <p class="edition-line">
+      <span>Vol. I · No. 342</span>
+      <span>Tuesday, December 8, 2026</span>
+    </p>
+  </header>
+
+
+
+
+  <section id="front-page">
+    <h2 class="section-title">Page 6</h2>
+    <div class="columns">
+  <article class="story">
+    <h3 class="headline"><a href="https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/">If you use Tokio, you should override the default allocator</a></h3>
+    <p class="dateline"><span class="badge">L</span>      19 points · by fanf · dial9-rs.github.io · <a class="discuss" href="https://lobste.rs/s/vew2gy/if_you_use_tokio_you_should_override">discuss</a>
+    </p>
+<p class="lede">This is a guest post from Matthew Pope. I spend a lot of time telling folks to not use the default allocator, this post captures a lot of the &#34;why.&#34; — Russell AI was used to assist with organizing and editing this post, and was especially helpful at criticizing me whenever I contradicted myself. Adding a glossary for folks not familiar with the Rust ecosystem — Russell My team is building a multi-threaded Rust service on Tokio. Our serialization and deserialization were many times slower in production than in any benchmark I could run locally, and it was jeopardizing the entire project, 1 but it turned out that the serialization library was only a minor part of the problem. Once we figured out that we were seeing symptoms of contention for the global allocator, one of the most impactful …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Intel-raptor-lare_01.jpg" alt="Intel Hyper-Threading bug in multiple Core CPU generations" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html">Intel Hyper-Threading bug in multiple Core CPU generations</a></h3>
+    <p class="dateline"><span class="badge">L</span>      18 points · by classichasclass · notebookcheck.net · <a class="discuss" href="https://lobste.rs/s/kghacv/intel_hyper_threading_bug_multiple_core">discuss</a>
+    </p>
+<p class="lede">Intel has documented a Hyper-Threading bug affecting several generations of its Core processors. Under certain conditions, one logical thread can delay instruction execution on the other thread sharing the same physical CPU core. For now, there is no fix for the issue. Intel added the entry to the latest revision of its 13th/14th Gen Core specification update, dated November 2026. It appears under the same description, &#34;Unexpected System Software Behavior on Systems With Intel Hyper-Threading Technology Enabled&#34;, with different identifiers depending on the processor family: ADL095 for Alder Lake, RPL081 for Raptor Lake and Raptor Lake Refresh, and MTL085 for Meteor Lake. The issue also affects some Core Ultra 200U series processors. Intel&#39;s description is identical across the affected …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://kerkour.com/rust-fast-cryptography">Modern cryptography is fast, so you have no excuse for continuing to use C and Assembly</a></h3>
+    <p class="dateline"><span class="badge">L</span>      16 points · by blainehansen · kerkour.com · <a class="discuss" href="https://lobste.rs/s/2rjlel/modern_cryptography_is_fast_so_you_have_no">discuss</a>
+    </p>
+<p class="lede">By this point you probably know that AI-assisted security researchers are finding major vulnerabilities, often remotely exploitable, in basically all the software projects that our world rely on. According to</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://edvong.com/avatar.jpg" alt="How to Stop Generic Type Explosion in Rust" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://edvong.com/stop-generic-type-explosion/">How to Stop Generic Type Explosion in Rust</a></h3>
+    <p class="dateline"><span class="badge">L</span>      16 points · by blainehansen · edvong.com · <a class="discuss" href="https://lobste.rs/s/gx3op0/how_stop_generic_type_explosion_rust">discuss</a>
+    </p>
+<p class="lede">There is a popular tendency in the Rust ecosystem, often treated as a mark of clever design: stuffing all state and syntax structure into generic type parameters. Many type-heavy designs get carried away with this kind of &#34;compile-time magic,&#34; wrapping another layer of generics around the return type on every method call. It feels neat until the compiler spits out dozens of lines of nested type errors, or outright refuses to build just because you tried to append a filter dynamically inside an if branch. In the previous post , we opened a generic &lt;Ctx&gt; slot on our core traits to hand third-party type extensibility back to the user. That got us around the orphan rule, but it immediately introduces another hazard: generics in Rust are contagious . Once a low-level trait takes a generic …</p>  </article>
+  <article class="story">
+<img class="thumb" src="http://vitalik.ca/images/icon.png" alt="What AI math is like: a look into the sub-n-log-n multiplication algorithm" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html">What AI math is like: a look into the sub-n-log-n multiplication algorithm</a></h3>
+    <p class="dateline"><span class="badge">L</span>      15 points · by andyc · vitalik.eth.limo · <a class="discuss" href="https://lobste.rs/s/hrz9tm/what_ai_math_is_like_look_into_sub_n_log_n">discuss</a>
+    </p>
+<p class="lede">Recently, AI has made a significant number of algorithmic discoveries: sub-n-log-n integer multiplication , matrix multiplication in O(n 9/4 ) , disproving the exponential time hypothesis , a quantum quasi-polynomial attack on lattices , and there are reports of more cryptographic attacks soon to come. As of the time of this writing, the most-feared is a rumored O(n 1/3 ) attack on elliptic curves, which would move some existing real-world cryptography deployments into the realm of (albeit very very expensive) practical attackability. However, most - but not all - of the results appear &#34;galactic&#34; - impressive asymptotic runtimes, but with constant factors so large that they do not matter at any practical sizes. This article will describe in detail one of the above results - specifically …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://ahelwer.ca/post/2026-12-06-tla-tutorial/seattle.jpg" alt="Create your own TLA+ tools" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://ahelwer.ca/post/2026-12-06-tla-tutorial/">Create your own TLA+ tools</a></h3>
+    <p class="dateline"><span class="badge">L</span>      15 points · by ahelwer · ahelwer.ca · <a class="discuss" href="https://lobste.rs/s/l0hqnc/create_your_own_tla_tools">discuss</a>
+    </p>
+<p class="lede">TLA⁺ model checking has a pretty good abstraction where you don’t really need to know how it works to use it, but any curious person will eventually want to know more. For those of you so inclined, I wrote this tutorial on how to create your own TLA⁺ tools ! The tutorial is an attempt to distill my knowledge gained from working on the TLA⁺ tools the past few years. By working through the tutorial, you will learn the basics of lexing, parsing, interpretation, and finally finite-state model checking for the TLA⁺ formal specification language. It will prepare you for writing advanced TLA⁺ specs, reasoning about their model checking performance, and even contributing to the TLA⁺ tools yourself. Finally, you will end up with a minimal TLA⁺ model checker of your own which is easy to extend with …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://iis2bleed.com/og-card.png" alt="iis2bleed (CVE-2026-145705): HTTP/2 over-read in http.sys leaks IIS machineKey" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://iis2bleed.com/">iis2bleed (CVE-2026-145705): HTTP/2 over-read in http.sys leaks IIS machineKey</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      15 points · by praseodym · iis2bleed.com · <a class="discuss" href="https://news.ycombinator.com/item?id=50814259">discuss</a>
+    </p>
+<p class="lede">A stale range count in http.sys lets an unauthenticated HTTP/2 or HTTP/3 request read past the end of a cached file. On IIS that returns web.config, machineKey included. With the machineKey, an attacker runs commands on the server. iis2bleed, tracked as CVE-2026-145705, is a stale range count in http.sys, the Windows kernel HTTP driver under IIS. After discarding an unsatisfiable range, the driver still uses the original count to build the response. The extra response part can extend beyond the file buffer into adjacent memory. Vector CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N , as scored by Microsoft for the memory disclosure. Four requests decide what sits next to a public file in the IIS file cache. A fifth, over HTTP/2, reads past the end of that file and into web.config …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://ratfactor.com/cards/html-code-blocks">Formatting code blocks in HTML</a></h3>
+    <p class="dateline"><span class="badge">L</span>      13 points · by hwj · ratfactor.com · <a class="discuss" href="https://lobste.rs/s/1uvn7d/formatting_code_blocks_html">discuss</a>
+    </p>
+<p class="lede">Today I finally decided to make up my mind once and for all on how I display source code blocks in HTML. I’d take a look at the options and pick a solution that would be &#34;the right thing&#34; 99% of the time. This has vexed me for years, by the way. Ever since I got on the &#34;HTML should be used semantically&#34; train. It turns out that once you get on that train, the basic ride is correct and important , but only regret awaits those who follow the train to its final destination. Ride the train, but get off at the first reasonable stop and enjoy your life. That train is destined to a semantic hell constructed block-by-block with good intentions. Displaying inline code correctly is absurdly easy and obvious: Here’s what it looks like with my styling on this page: The expected and desired rendering …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html">Using 4016017 threads and asynchronous exceptions to solve AoC1.1</a></h3>
+    <p class="dateline"><span class="badge">L</span>      13 points · by romes · alt-romes.github.io · <a class="discuss" href="https://lobste.rs/s/rrb90x/using_4016017_threads_asynchronous">discuss</a>
+    </p>
+<p class="lede">Once in a while I feel like doing something silly. So… here’s a solution to the first and easiest Advent of Code challenge using O ( n 2 ) O(n^2) threads and asynchronous exceptions, uninterruptible masking, and even IO-fixpoints. Beware! The Haskell in this post is not for the faint of heart. To get the problem statement out of the way, here’s my one-liner solution: The input is given in a file called i , and it’s just a list of numbers like: In this list, the number occurring more often is 222 , which occurs twice. The problem is simply to take the three numbers occurring more often and taking their product. The “official” input has 2004 lines. This solution should be easy to read, even for non-Haskellers. Just read it right to left, starting with readFile (because f . g stands for …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://tenlux.tech/ladybird/screenshots/og-card-en.png" alt="Show HN: Ladybird browser engine ported to Android" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://tenlux.tech/ladybird/en/">Show HN: Ladybird browser engine ported to Android</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      13 points · by tenlux · tenlux.tech · <a class="discuss" href="https://news.ycombinator.com/item?id=50807427">discuss</a>
+    </p>
+<p class="lede">Not Chromium and not WebKit: our own LibWeb engine. Tabs, history, popups, downloads, H.264/H.265 video and audio, fullscreen playback, color emoji — in the dark Lucent interface. Android 11+ · arm64 · 189 MB · signed by TenLux · free An update on top of 0.1.0, shaped by the first week of feedback. Every frame asked for a full layout pass - an endless frame-to-layout loop. Fixed: idle services no longer burn CPU (was 90-100%). 0.1.6 idle A second tab no longer crashes the page process on sites that use localStorage. 0.1.5 tabs Downloading a new build now shows progress and the file check — the app no longer looks frozen during the 190 MB transfer. 0.1.4 progress Two interface languages with an in-app switch that applies immediately. Add a page, open the list, navigate or delete with a …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://vllm.ai/blog-assets/figures/2026-12-07-sleep-whole-gpu/hero.png" alt="vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://vllm.ai/blog/2026-12-07-sleep-whole-gpu">vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      13 points · by gmays · vllm.ai · <a class="discuss" href="https://news.ycombinator.com/item?id=50809711">discuss</a>
+    </p>
+<p class="lede">In colocated RL, vLLM sleeps between rollouts so the trainer can use the GPUs. Anything vLLM leaves on a GPU while asleep is memory the trainer doesn&#39;t get. Together with NVIDIA and Alibaba Cloud, we took one setup, DeepSeek-V4.1-Flash with DP4EP4 on a GB300 node (driver 610), from 16,730 MiB on the busiest GPU during a level-1 sleep (level 1 keeps the weights in host memory and drops the KV cache) down to 3 MiB . After the first cycle, sleep takes 3–6 s and wake 4–7 s, and accuracy doesn&#39;t change. Figure 1: GPU memory per GPU while asleep, DeepSeek-V4.1-Flash DP4EP4. Each row builds on the row above. What is in vLLM today. Merged on main: no CUDA contexts in API servers ( vllm#67756 ), cudaHostAlloc backups ( vllm#72037 ), the graph pool release ( vllm#59909 ), NCCL suspend ( …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" alt="Exit Signs: a Deep Dive into the Backhaul Infrastructure of User-Installed Residential Proxies" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://arxiv.org/abs/2612.07426">Exit Signs: a Deep Dive into the Backhaul Infrastructure of User-Installed Residential Proxies</a></h3>
+    <p class="dateline"><span class="badge">L</span>      12 points · by fanf · arxiv.org · <a class="discuss" href="https://lobste.rs/s/9m3mpu/exit_signs_deep_dive_into_backhaul">discuss</a>
+    </p>
+<p class="lede">arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv&#39;s community? Learn more about arXivLabs .</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter.jpg" alt="For random numbers on the GPU, encrypt a counter" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/">For random numbers on the GPU, encrypt a counter</a></h3>
+    <p class="dateline"><span class="badge">L</span>      12 points · by fanf · klauria.tech · <a class="discuss" href="https://lobste.rs/s/hsfd0y/for_random_numbers_on_gpu_encrypt_counter">discuss</a>
+    </p>
+<p class="lede">I’m writing this to tell you about an elegant and simple idea that might make your code go faster. Depending on how you use GPUs, your code might already be using this idea: it has gone mainstream in ML frameworks since I first heard about it and wrote a library ten years ago in 2016. The idea is not mine! I just find it aesthetically pleasing, and so might you. (Don’t use my old library! It used unsupported internal cuRAND functions. There are better options now, like cuRANDDx.) Here’s the idea: if you’re generating random numbers on a GPU, by default you should avoid RNGs with internal state that’s updated for every number produced. Instead, prefer a stateless RNG that works by encrypting or hashing a counter. There are some excellent options so you don’t need to roll your own, called …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://ncase.me/alexnot-paper/AlexNot2026.pdf">Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching</a></h3>
+    <p class="dateline"><span class="badge">L</span>      11 points · by Rexxar · ncase.me · <a class="discuss" href="https://lobste.rs/s/biy6xo/understanding_is_compression_problem">discuss</a>
+    </p>
+<p class="lede">Abstract: To discover what deep learning is missing, let’s see how far we can go with deep learning missing. We present ALEXNOT: a minimalist experiment in pure-symbolic AI — no neural nets — to tackle ARC-AGI, a test of fluid reasoning. AlexNot is a discrete program inductor, inspired by Global Workspace Theory and 3 universal principles from Cognitive Science: understanding is compression, problem-solving is search, intuition is pattern-matching. [...]</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://opengraph.githubassets.com/3c37cce46bab9299c22eb5e22ccadea5798d2ac93f09b48f10ea60bb6ffc02e6/davedx/velo" alt="Velo: Compression faster than Brotli and LZ4" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://github.com/davedx/velo">Velo: Compression faster than Brotli and LZ4</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      10 points · by davedx · github.com · <a class="discuss" href="https://news.ycombinator.com/item?id=50764333">discuss</a>
+    </p>
+<p class="lede">High-velocity lossless compression engineered for the modern web, ARM64 (NEON), and x86_64 (AVX2 + BMI2 + SSE4.2) — beating Brotli by 2.5×–48× in Standard mode and beating LZ4-HC on both speed and compression ratio in Turbo mode. What you are seeing above: A live, real-time HTTP/1.1 race between Brotli ( Content-Encoding: br , -q9 ) and Velo ( Content-Encoding: velo , -L9 MT-4) transferring 254.76 MiB of real modern web assets (20× a 12.74 MiB held-out HTML/CSS/JS/JSON corpus) over local TCP sockets and decoding natively with libbrotlidec and libvelo on Apple M1 Pro (ARM64). Velo finishes 3.25× faster end-to-end ( 210.9 ms vs. 685.5 ms ), decodes 9.39× faster ( 4,652 MiB/s vs. 495 MiB/s ), delivers the first 4 KiB 21.4× sooner , saves 89.4% decode CPU , and passes 100% SHA-256 byte-exact …</p>  </article>
+    </div>
+  </section>
+
+  <nav class="pagination" aria-label="Pages">
+<a class="pg-arrow" href="2026-12-08-p5.html">‹</a><a href="2026-12-08.html">1</a><a href="2026-12-08-p2.html">2</a><a href="2026-12-08-p3.html">3</a><a href="2026-12-08-p4.html">4</a><a href="2026-12-08-p5.html">5</a><span class="pg-current">6</span>
+<a href="2026-12-08-p7.html">7</a><a href="2026-12-08-p8.html">8</a><a href="2026-12-08-p9.html">9</a><a class="pg-arrow" href="2026-12-08-p7.html">›</a>  </nav>
+
+
+  <footer>
+    <p>Assembled automatically each day from <a href="https://news.ycombinator.com/">Hacker News</a> and <a href="https://lobste.rs/">lobste.rs</a>. Not affiliated with either.</p>
+    <p>136 stories · 1 cross-posts merged · 130 excerpts · 93 images</p>
+    <p><a href="https://github.com/JoaoCostaIFG/log-tail">Source code</a></p>
+  </footer>
+
+</div>
+</body>
+</html>

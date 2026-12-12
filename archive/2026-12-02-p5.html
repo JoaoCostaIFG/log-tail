@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log Tail — Wednesday, December 2, 2026 — Page 5</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../style.css?v=85f37727">
+</head>
+<body>
+<div class="paper">
+
+  <header class="masthead">
+    <nav class="topbar">
+      <a href="../index.html">Front Page</a>
+      <a href="../index.html#archive">Archive</a>
+    </nav>
+    <h1><a class="masthead-link" href="../index.html">Log Tail</a></h1>
+    <p class="edition-line">
+      <span>Vol. I · No. 336</span>
+      <span>Wednesday, December 2, 2026</span>
+    </p>
+  </header>
+
+
+
+
+  <section id="front-page">
+    <h2 class="section-title">Page 5</h2>
+    <div class="columns">
+  <article class="story">
+<img class="thumb" src="https://images.prismic.io/cdn77-blog/sKgtw9P7RKYTqoid_CDN77-download-speed-graph_miniatura_4.jpg?auto=format,compress&amp;rect=0,53,2048,1072&amp;w=1200&amp;h=628" alt="Uncovering Hidden TCP Throttling in the Linux Kernel" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://www.cdn77.com/blog/debugging-nginx-linux-contribution">Uncovering Hidden TCP Throttling in the Linux Kernel</a></h3>
+    <p class="dateline"><span class="badge">L</span>      46 points · by untitaker · cdn77.com · <a class="discuss" href="https://lobste.rs/s/5tvkbt/uncovering_hidden_tcp_throttling_linux">discuss</a>
+    </p>
+<p class="lede">One day, a customer was complaining about slow download speeds from one of our edge servers. Since the internet is full of unpredictability, complaints like that occasionally happen, but this time, there were no error codes. We couldn&#39;t reproduce the issue. The only thing we could see was lower traffic on the network interface. The strangest part was that it happened randomly, recovered on its own, and it didn&#39;t affect all clients connected to that server. CDNs are usually built in a multi-layer setup. When a client requests content, the closest edge node serves it from its cache. If the content isn&#39;t there, the edge fetches it from an upper layer. The request can travel further up until it reaches a shield node, which finally fetches the content from the customer&#39;s origin. At CDN77, all …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://opengraph.githubassets.com/f4beb5186f3af0f64f6c68ad05a8bacd93d6319f7abac7f5ce6af2699605448b/Zaneham/jovial-compiler" alt="Jovial J73 Compiler" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://github.com/Zaneham/jovial-compiler">Jovial J73 Compiler</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      37 points · by Bluestein · github.com · <a class="discuss" href="https://news.ycombinator.com/item?id=50721114">discuss</a>
+    </p>
+<p class="lede">A fully functional native compiler for JOVIAL J73 (MIL-STD-1589C), a programming language from 1959 designed for bombing things more accurately. Now you too can experience the joy of military avionics software development from your gaming PC. I wrote this whilst learning Rust (mistake) and kind of applied a tutorial which heavily featured LLVM. Hence this compiler. I&#39;m currently looking at doing a rewrite in C, also JOVIAL is still featured in embedded software. Running LLVM which is a heck of a dependency is not a good idea in the embedded space. So please watch out for the rewrite (I&#39;ve also done a version of this in OCaml but thats neither here nor there) JOVIAL (Jules&#39; Own Version of the International Algebraic Language) was created in 1959 because apparently FORTRAN wasn&#39;t violent …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://tecolot.com/">Tecolot - Native terminal for macOS</a></h3>
+    <p class="dateline"><span class="badge">L</span>      31 points · by atmosx · tecolot.com · <a class="discuss" href="https://lobste.rs/s/ayjx8b/tecolot_native_terminal_for_macos">discuss</a>
+    </p>
+<p class="lede">A native macOS terminal with CoreText and Metal rendering, native tabs and splits, rich terminal compatibility, and profiles that make every window yours. CoreText layout and optional Metal drawing, with a dedicated render loop that coalesces terminal updates. Open native macOS tabs, split panes in either direction, and move focus without leaving the keyboard. Unicode, TrueColor, bidirectional text, rich keyboard and mouse protocols, and inline graphics. Search and favorite built-in themes, import iTerm2 colors, or duplicate a theme and edit every color. Create profiles for different shells, fonts, themes, working directories, environment values, and window behavior. Switch profiles without rebuilding your setup. Get the signed and notarized DMG from the latest GitHub release. Tecolot …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://gamesbymason.com/blog/2026/porting-nyc-to-macos/thumb.png" alt="I ported my Vulkan game engine to macOS in one day" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://gamesbymason.com/blog/2026/porting-nyc-to-macos/">I ported my Vulkan game engine to macOS in one day</a></h3>
+    <p class="dateline"><span class="badge">L</span>      30 points · by Miaourt · gamesbymason.com · <a class="discuss" href="https://lobste.rs/s/refvpj/i_ported_my_vulkan_game_engine_macos_one">discuss</a>
+    </p>
+<p class="lede">A friend lent me his MacBook for the month, and I took advantage of this opportunity to port the game engine I wrote for my roguelike deckbuilder Now You’re Cooking! to aarch64 and x86_64 macOS. I wrote the game engine in Zig ; the renderer is built on Vulkan using the strategies described Fast, Flexible, and Simple Rendering in Vulkan . The engine libraries are open source although I don’t have a good public example project wiring them all together at the moment. I was able to get the game running day one of having mac access, and then I spent two additional days cleaning up my build process so that I won&#39;t need regular access to a mac in the future. A few weeks later I fixed a bug a user encountered that I elaborate on here . Deploying builds from a new Linux, Windows, or macOS machine …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/764189ed-1bdc-41bc-b424-7a7e09cf9cdd/vecteezy_continuous-one-line-drawing-edit-sign-and-symbol-pencil-icon_60561837.jpg?t=1787599160" alt="The cost of misdiagnosing a performance problem" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://www.modernleader.is/p/the-cost-of-misdiagnosing-a-performance-problem">The cost of misdiagnosing a performance problem</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      29 points · by mooreds · modernleader.is · <a class="discuss" href="https://news.ycombinator.com/item?id=50690211">discuss</a>
+    </p>
+<p class="lede">Read our Privacy policy and Terms of use for more information. The free 2027 Reset Challenge starts January 4. Join here → Effort and skill can&#39;t make up for a missing &#34;why&#34; As I mentioned last week, I recently started an Industrial-Organizational Psychology master’s program at the University of Georgia (Go Dawgs!), and I said I&#39;d start pulling my insights into this newsletter. This is the first iteration. Let me know what you think! I ran a Shopify agency for nearly a decade. For a while, I couldn&#39;t figure out why some genuinely good engineers kept building the hard way. I was also new to managing engineers and still had many leadership surprises ahead of me. This is one of those stories. This takes place back in maybe 2019 or 2020, so pre-AI building. The Shopify ecosystem had a unique …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://stephanhagemann.com/images/posts/2026-10-15-architecture.png" alt="My website is now its own social media account" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://stephanhagemann.com/posts/2026-10-15-17-42-00-my-website-is-its-own-social-media-account">My website is now its own social media account</a></h3>
+    <p class="dateline"><span class="badge">L</span>      25 points · by hongminhee · stephanhagemann.com · <a class="discuss" href="https://lobste.rs/s/qktfqs/my_website_is_now_its_own_social_media">discuss</a>
+    </p>
+<p class="lede">I mostly think about structure in software and in the teams that build it. What belongs together, what should stay apart, and why that&#39;s harder than it sounds. Five years ago I wrote about making this website come to life by connecting it to social media . The idea was, and still is, that my writing lives here, and the conversation about it should show up here too. For most of those five years, the connections ran through other people’s services: webmention.io collected the comments, Bridgy and later Bridgy Fed carried my posts out to Twitter, the fediverse and Bluesky, and carried the replies and likes back. Last week I cut those out. This site is now its own fediverse account, its own Bluesky account, and it receives its own webmentions. Nothing sits between you and it except the …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://s2.dev/blog/segment-packing-card.jpg" alt="Coalescing small writes on object storage" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://s2.dev/blog/segment-packing">Coalescing small writes on object storage</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      23 points · by infiniteregrets · s2.dev · <a class="discuss" href="https://news.ycombinator.com/item?id=50679125">discuss</a>
+    </p>
+<p class="lede">With no limit on how many streams you can create, many of the applications built on S2 model their data as a stream per entity (per agent session , per device , per collaborative document , per user or per job) rather than a handful of big topics that everything gets multiplexed into. Each of those streams is its own durable, ordered log that can be read from any position, retained on its own schedule, and deleted once it is done. So the number of streams grows with your users and sessions rather than with your infrastructure! Offering that as a serverless service means the complexity lands on our side, and we have to manage it without wrecking our unit economics. On S3, that mostly comes down to request costs, and packing small writes from many streams together cut the PUT s they cost us …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://mattkeeter.com/blog/2026-11-23-snowflake/hero.png" alt="An O(N) implicit representation for the Koch Snowflake" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://www.mattkeeter.com/blog/2026-11-23-snowflake/">An O(N) implicit representation for the Koch Snowflake</a></h3>
+    <p class="dateline"><span class="badge">L</span>      22 points · by HugoDaniel · mattkeeter.com · <a class="discuss" href="https://lobste.rs/s/ui1ugn/o_n_implicit_representation_for_koch">discuss</a>
+    </p>
+<p class="lede">This blog post was supposed to be about the Menger Sponge . I had come up with a clever strategy to use domain repetition – which is essentially free in implicit surfaces – to generate the fractal without an exponential blowup in element count. There were a bunch of cool pictures, and each one linked to an interactive demo in Halfspace . Here&#39;s an example, so you know what you missed: You can click this image (and indeed every image in this blog post) to load the model in Halfspace. I&#39;d recommend doing so on a desktop; the Halfspace UI is un-suitable for phone screens and not optimized for touch interactions. Anyways, the blog post was almost done, and I went to link to Inigo Quilez&#39;s writeup on domain repetition . Down near the bottom of his writeup, he linked to another article titled …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://modulovalue.com/assets/posts/touch-id-for-sudo/setup.jpg" alt="You can use Touch ID for sudo" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://modulovalue.com/blog/touch-id-for-sudo/">You can use Touch ID for sudo</a></h3>
+    <p class="dateline"><span class="badge">L</span>      22 points · by modulovalue · modulovalue.com · <a class="discuss" href="https://lobste.rs/s/xsci5l/you_can_use_touch_id_for_sudo">discuss</a>
+    </p>
+<p class="lede">I got tired of typing my password every time I ran my agents ran sudo , so I switched it to Touch ID. Now a small prompt shows up. You can set this up in about a minute. sudo asks PAM (the pluggable authentication modules macOS inherited from Unix) whether you are who you say you are. Apple ships a PAM module called pam_tid.so that asks the fingerprint sensor instead. Since macOS Sonoma there&#39;s a config file for local changes that survives system updates, and Apple even provides a template for it with the right line commented out: Remove the # in front of this line and save: sufficient means a matching fingerprint is enough by itself. If you cancel the prompt, sudo falls back to asking for your password like before, so you can&#39;t lock yourself out with this. Open a new terminal and run …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://typesig.pl/assets/images/post-headers/aop-2026.png" alt="Advent of Proof 2026 Edition" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://typesig.pl/2026/11/21/advent-of-proof-2026.html">Advent of Proof 2026 Edition</a></h3>
+    <p class="dateline"><span class="badge">L</span>      20 points · by lorenzleutgeb · typesig.pl · <a class="discuss" href="https://lobste.rs/s/k2tzvi/advent_proof_2026_edition">discuss</a>
+    </p>
+<p class="lede">TypeSig is pleased to announce that Advent of Proof is back this year. Each day from 12th of December to the 23rd, we will release a theorem that you must formalise and prove using either Lean or Agda (your choice!). Each problem is accompanied with a description, and hints if you get stuck. Depending on how fast you solve it and how many hints you use, you will score points on our leaderboard to battle it out for pride and glory. There will be prizes for the top scoring University of Edinburgh students. Regardless of whether you are just getting started or experienced with theorem proving, we hope there is something interesting to think about in the problem set. The writers of each of our problems will be credited in the description when they are published each day. You must have a …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://entropicthoughts.com/killed-any-mutants-recently">Killed any mutants lately?</a></h3>
+    <p class="dateline"><span class="badge">L</span>      20 points · by kqr · entropicthoughts.com · <a class="discuss" href="https://lobste.rs/s/t9cnft/killed_any_mutants_lately">discuss</a>
+    </p>
+<p class="lede">These days, nearly everyone has automated tests running in ci . It’s also popular to attempt to measure the effectiveness of the test suite, by seeing how well it covers the code under test. A low number for the measured test coverage means there is business logic that isn’t exercised by tests. When people measure test coverage, they nearly always measure statement coverage or the more exhaustive branch coverage . Would you be surprised if I told you both are wrong? There is only one type of test coverage that tells us about gaps in the test suite, and it’s called mutation coverage . It’s rarely used. To compute the mutation coverage for a test suite, we generate large numbers of copies of the code under test. In each copy, we deliberately inject a small bug in the program logic. Here are …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://lithowar.com/lithography-war/og.png" alt="Lithography War: Never Interrupt the Enemy" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://lithowar.com/lithography-war/">Lithography War: Never Interrupt the Enemy</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      19 points · by walterbell · lithowar.com · <a class="discuss" href="https://news.ycombinator.com/item?id=50695005">discuss</a>
+    </p>
+<p class="lede">At the heart of the AI race, while East and West stockpile advanced processors, a quiet technology battle is under way that few outsiders understand: chip lithography, which sets the ceiling on what a fab can make. The opening shots were a series of US export controls meant to keep the most critical lithography tools out of China&#39;s hands. Chinese fabs kept making advanced chips anyway, using the Western litho tools they could still buy and a few basic fab-running principles most Western fabs aren&#39;t willing to follow. Meanwhile, Chinese toolmakers are racing to build their own versions of the restricted systems. That&#39;s the real endgame. The working assumption in Washington is that time is running out. The thinking goes that we must close the lithography loophole while we still can, because …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://cdn.sanity.io/images/h6kk644c/production/7d2c41112cb16060fd4bd766dc305d53127f6a8c-2000x1050.jpg?w=1200&amp;h=630" alt="Cyclospora Forever?" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://ambrook.com/offrange/crops/cyclospora-forever">Cyclospora Forever?</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      16 points · by surprisetalk · ambrook.com · <a class="discuss" href="https://news.ycombinator.com/item?id=50698860">discuss</a>
+    </p>
+<p class="lede">Somewhere in the middle of this summer’s unprecedented Cyclospora outbreak , food safety lawyer Bill Marler paused his upward-ticking tally of infections to ponder a disturbing thought. With so many people contracting explosive diarrhea from this parasite clinging to lettuce leaves, where were all the egg-like structures called oocysts, one of Cyclospora’s lifecycle stages, ending up? Oocysts were being excreted from lettuce that was grown for Taylor Farms in Mexico by the billions or trillions into our sewage systems. Was it possible some of them were evading the wastewater treatment process to settle in and mature in our fields and waterways, too? The conventional wisdom about Cyclospora is that it’s endemic—that is, native to—countries in the Global South where warm conditions are …</p>  </article>
+  <article class="story">
+<img class="thumb full" src="https://dunin.dundns.eu/images/trace-preview.png" alt="Trace a recursive DNS lookup in your browser" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://dunin.dundns.eu/">Trace a recursive DNS lookup in your browser</a></h3>
+    <p class="dateline"><span class="badge">L</span>      15 points · by amir · dunin.dundns.eu · <a class="discuss" href="https://lobste.rs/s/owumrh/trace_recursive_dns_lookup_your_browser">discuss</a>
+    </p>
+  </article>
+  <article class="story">
+<img class="thumb" src="https://opengraph.githubassets.com/5387d3a208ec7944dca5a5f57088243a8430e6a98b5065723a7d05352634c669/derbaroser-eng/stripe-delivery-audit" alt="Stripe payment links that charge a buyer and deliver nothing" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://github.com/derbaroser-eng/stripe-delivery-audit">Stripe payment links that charge a buyer and deliver nothing</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      15 points · by dbaros · github.com · <a class="discuss" href="https://news.ycombinator.com/item?id=50723588">discuss</a>
+    </p>
+<p class="lede">Find the Stripe Payment Links that take a customer&#39;s money and deliver nothing. A Payment Link has an after_completion setting. Left at its default, the buyer pays and then sees a receipt page: no file, no download, no instructions. Set to redirect , it breaks the moment the destination page moves, and the buyer pays to land on a 404. Both failures are silent. The payment succeeds, so the dashboard shows revenue, and the first signal is a refund request, a support email you cannot answer, or a chargeback. This script walks every active Payment Link on an account and resolves, for each one, where a buyer actually ends up after paying. Soft-404 detection is the part most link checkers miss: a GitHub Pages site that loses a file often serves a 200 with a &#34;Page not found&#34; body, so a plain …</p>  </article>
+    </div>
+  </section>
+
+  <nav class="pagination" aria-label="Pages">
+<a class="pg-arrow" href="2026-12-02-p4.html">‹</a><a href="2026-12-02.html">1</a><a href="2026-12-02-p2.html">2</a><a href="2026-12-02-p3.html">3</a><a href="2026-12-02-p4.html">4</a><span class="pg-current">5</span>
+<a href="2026-12-02-p6.html">6</a><a href="2026-12-02-p7.html">7</a><a href="2026-12-02-p8.html">8</a><a href="2026-12-02-p9.html">9</a><a class="pg-arrow" href="2026-12-02-p6.html">›</a>  </nav>
+
+
+  <footer>
+    <p>Assembled automatically each day from <a href="https://news.ycombinator.com/">Hacker News</a> and <a href="https://lobste.rs/">lobste.rs</a>. Not affiliated with either.</p>
+    <p>132 stories · 4 cross-posts merged · 128 excerpts · 90 images</p>
+    <p><a href="https://github.com/JoaoCostaIFG/log-tail">Source code</a></p>
+  </footer>
+
+</div>
+</body>
+</html>

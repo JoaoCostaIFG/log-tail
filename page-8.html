@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log Tail — Friday, December 18, 2026 — Page 8</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css?v=85f37727">
+</head>
+<body>
+<div class="paper">
+
+  <header class="masthead">
+    <nav class="topbar">
+      <a href="index.html">Front Page</a>
+      <a href="index.html#archive">Archive</a>
+    </nav>
+    <h1><a class="masthead-link" href="index.html">Log Tail</a></h1>
+    <p class="edition-line">
+      <span>Vol. I · No. 352</span>
+      <span>Friday, December 18, 2026</span>
+    </p>
+  </header>
+
+
+
+
+  <section id="front-page">
+    <h2 class="section-title">Page 8</h2>
+    <div class="columns">
+  <article class="story">
+    <h3 class="headline"><a href="https://sqlite.org/forum/forumpost/3609795cdc8d">Show HN: SQLite&#39;s canonical JavaScript/WASM now builds without Emscripten</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      5 points · by sgbeal · sqlite.org · <a class="discuss" href="https://news.ycombinator.com/item?id=50947108">discuss</a>
+    </p>
+<p class="lede">What follows will only be of interest to those who create their own builds of the ext/wasm directory. The JS/WASM build has finally achieved a long pipe dream of mine: independence from Emscripten. It can now build with any clang which is capable of compiling and linking WASM, e.g. the WASI SDK or the clang which ships with Emscripten (in which case it bypasses all of the Emscripten-specific tooling). This is currently in feature branch wasm-rework-2026 and is expected to become the new normal in release 3.56. (Edit: merged into trunk at src:542ca2b5d829adbd .) For end users of the library this change means nothing - there is only a single visible API-level difference and it&#39;s a trivial thing nobody would ever notice (and it&#39;s a bugfix, in any case). The biggest single (but …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt">The resurrection of StaLIN</a></h3>
+    <p class="dateline"><span class="badge">L</span>      4 points · by Bunny351 · call-with-current-continuation.org · <a class="discuss" href="https://lobste.rs/s/09vro8/resurrection_stalin">discuss</a>
+    </p>
+  </article>
+  <article class="story">
+<img class="thumb" src="https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/68e6d6dab0f1962695135365_2024_10_DiscordBlog_DevandEngineers-1.png" alt="Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong">Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong</a></h3>
+    <p class="dateline"><span class="badge">L</span>      4 points · by eatonphil · discord.com · <a class="discuss" href="https://lobste.rs/s/fqd4br/shed_load_how_discord_sheds_right_traffic">discuss</a>
+    </p>
+<p class="lede">Discord is down. You’ve been paged, it’s 2 am (bummer, it would be really nice to be asleep). It could be many things: Either way, it’s your job to bring Discord back up. You look at graphs (&#34;Yup, things seem unhappy.&#34;) as your pager continuously beeps next to you. Availability is at 80% and dropping. You’re starting to see a thundering herd as traffic gets retried. Most client requests respect backoff headers, but sometimes features are doing something custom that causes millions of Discord clients to retry continuously. Our bot callers (of which we have many) also don&#39;t necessarily respect backoffs. Together, this puts more pressure on the system. You’ve enabled the fix, but traffic is so unexpectedly wonky (periodic retry storms or one endpoint’s request rate climbing without end) that …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://blog.cofree.coffee/2026-12-17-universal-pairing-of-machines/">Universal Pairing of Machines</a></h3>
+    <p class="dateline"><span class="badge">L</span>      4 points · by solomon · blog.cofree.coffee · <a class="discuss" href="https://lobste.rs/s/fvgs0q/universal_pairing_machines">discuss</a>
+    </p>
+<p class="lede">An Ay^B Mealy Machine is the &#39;universal thing&#39; that interacts with a By^A Moore Machine. It&#39;s the universal thing that can be put together with a By^A Moore Machine. They&#39;re not just two different definitions, they are dual in a certain sense. Mealy is the universal thing that interacts with Moore. That means three things, which we can prove: NOTE: A literate Agda file is available here . In the library we define Mealy as a lens (S × I) y^ S ⇒ O y^ ⊤ . A Mealy machine can also be encoded using internal hom as S y^ S ⇒ [ O y^ ⊤ , I y^ ⊤ ] : In the library we define Moore as a lens S y^ S ⇒ O y^ I . Here we use the internal hom representation which is isomorphic: We can derive the Mealy interface by bracketing Moore interface ( Oy^I ) with 𝕐 : One step of the closed loop feeds each machine …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://dl.acm.org/doi/10.1145/3623759.3624548">Dynamic Linkers Are the Narrow Waist of Operating Systems (2023)</a></h3>
+    <p class="dateline"><span class="badge">L</span>      4 points · by typesanitizer · dl.acm.org · <a class="discuss" href="https://lobste.rs/s/sak0f4/dynamic_linkers_are_narrow_waist">discuss</a>
+    </p>
+<p class="lede">Abstract: While software applications, programming languages, and hardware have changed, operating systems have not. Widely-used commodity operating systems are still modelled after the ones designed in the seventies. The accumulated burden of backward compatibility with the large software ecosystems that run our workloads prevents systems from embracing more efficient and disruptive designs explored by the system research community. This paper advocates a fresh approach to operating system research, where innovations are incrementally integrated into operating systems, without disrupting existing software, to gradually reshape our daily-use systems. The dynamic linker emerges as a pivotal element in this transformation process, redefining system behavior. The paper outlines specific use …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://media.tweedegolf.nl/images/catalink-blog-main-image.jpg" alt="Advancing CATALINK: A verifiable, secure crisis communications system" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://tweedegolf.nl/en/blog/244/advancing-catalink-a-verifiable-secure-crisis-communications-system/">Advancing CATALINK: A verifiable, secure crisis communications system</a></h3>
+    <p class="dateline"><span class="badge">L</span>      4 points · by arcade · tweedegolf.nl · <a class="discuss" href="https://lobste.rs/s/tftalh/advancing_catalink_verifiable_secure">discuss</a>
+    </p>
+<p class="lede">What will it take to actually build a secure, trusted crisis communications system like CATALINK? IST partnered with Tweede Golf to create a proof of concept, considering user interface elements, cryptographic requirements, network protocols, and the operating system in order to bring the Puck device closer to leader use. What will it take to actually build a secure, trusted crisis communications system like CATALINK? IST partnered with Tweede Golf to create a proof of concept, considering user interface elements, cryptographic requirements, network protocols, and the operating system in order to bring the Puck device closer to leader use. This article was written in collaboration with colleagues from the Institute for Security and Technology (IST), whom we&#39;ve supported in the technical …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://quigleybits.github.io/frn/assets/screenshot.png" alt="Show HN: Frn, a sub-1 MB Linux file browser, editor, and sandboxed Git UI" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://quigleybits.github.io/frn/">Show HN: Frn, a sub-1 MB Linux file browser, editor, and sandboxed Git UI</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by Aidey80 · quigleybits.github.io · <a class="discuss" href="https://news.ycombinator.com/item?id=50939373">discuss</a>
+    </p>
+<p class="lede">Browse files, edit text, and review git changes in one sub-1 MB Linux binary. A CUA editor, sandboxed git, and live ANSI-16 themes with zero config. Silent frn v0.1.6 demo on Omarchy. Edit, move files, search, and review a diff. mise checks the SHA-256 digest from GitHub’s Releases API and installs only frn . Use the tarball for manual SHA256SUMS checks, frn.desktop or frn-cd.sh . Requirements. Linux x86_64, kernel 5.8+ to browse, preview, edit, and Trash. Git needs 6.2+ for status, diff, and log, or 7.1+ to stage, commit, and push. It also needs unprivileged user namespaces, a non-root user, and /usr/bin/git . The pre-built binary needs glibc 2.36+. At 100,000 rows, measured navigation was about 0.11 ms and RSS was 19.6 MiB (20,052 KiB) . Debounced git and content-only inotify handle …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://pressaudit.org/images/quiz-share/v3/discover.png?brand=mosaic2" alt="Show HN: Political personality test to show you news in and out of your bubble" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://pressaudit.org/free-political-personality-test">Show HN: Political personality test to show you news in and out of your bubble</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by SLHamlet · pressaudit.org · <a class="discuss" href="https://news.ycombinator.com/item?id=50940413">discuss</a>
+    </p>
+<p class="lede">Find out if you’re a Dejected Democrat, a Rearview Republican, or one of the other eight political personalities. At the end, get a personalized news briefing with Your Bubble and Outside Your Bubble. Answer honestly. There are no right or wrong answers. Enable JavaScript to take the test. The quiz asks 40 questions about issues, parties and public figures. Once you’ve answered enough questions, PressAudit compares your answers with ten political outlooks and shows you the closest match. You may agree with parts of several. Each type has a group of news outlets with a similar outlook. Your Bubble shows stories those outlets covered. Outside Your Bubble shows stories they missed. The comparison uses published coverage, so you can try it without sharing your reading history.</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://stacksolutions.dev/og-en.jpg" alt="Show HN: Free client-side SPF, DMARC, MX, and BIMI deliverability scanner" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://stacksolutions.dev/deliverability-test">Show HN: Free client-side SPF, DMARC, MX, and BIMI deliverability scanner</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by StackShortlist · stacksolutions.dev · <a class="discuss" href="https://news.ycombinator.com/item?id=50940602">discuss</a>
+    </p>
+<p class="lede">Runs directly in your browser. Get a 0 to 100 deliverability grade, an actionable DNS fix checklist, and route straight into #builder with dedicated sending infrastructure. Free instant check · No email or card required 12-24h launch (Oslo time) · Google Meet 09:00-21:00 Oslo (Dennis 09:00-15:00 Oslo, Lars 15:00-21:00 Oslo) · 30-day Pause-Until-Delivered guarantee. Click Run test or pick a sample domain to inspect MX, SPF, DMARC, and BIMI. Scoring breakdown: DMARC (35 pts), SPF (25 pts), MX (25 pts), and BIMI (15 pts). All lookups run directly from your browser. 30-day Pause-Until-Delivered · Zero lock-in · Cancel anytime Every domain audit maps directly to how corporate gateways (M365, Proofpoint, Google Workspace) filter cold B2B mail in production. 3.57% vs 0.94% letter bounce rate and …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://opengraph.githubassets.com/d8992c99338acb834b28e852e79f19e8b9994ab0ac99275e47ea10a0959d5a1f/azakhary/humanoit" alt="Show HN: Humanoit – Open-source 3D character editor in the browser" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://github.com/azakhary/humanoit">Show HN: Humanoit – Open-source 3D character editor in the browser</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by avetiszakharyan · github.com · <a class="discuss" href="https://news.ycombinator.com/item?id=50942393">discuss</a>
+    </p>
+<p class="lede">Shape, dress and animate 3D characters in your browser. Think of the body and face controls in MetaHuman Creator , the strand grooming tools in Ornatrix and the pattern-based clothing design in Marvelous Designer . Humanoit brings these workflows together in one open-source 3D editor. Sculpt a smile. Comb and trim individual locks of hair. Draw a 2D pattern, sew the panels together and simulate how the fabric drapes. Then change the character’s proportions and check the fit again without moving files between apps. The editor runs in desktop Chrome or Edge. Humanoit Companion is required , even for the first character. It prepares the character files on your computer and runs optional tools such as cloth simulation . You choose where to save your projects. Use Node.js 22.12 or newer . From …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://opengraph.githubassets.com/60b247673a719d1c95ee12f7e6e04879e49d564ee90f295f92262f417bd799f8/Jack-Aaron/crastinate-pro" alt="Show HN: Crastinate Pro – a to-do app made to help procrastinate more" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://github.com/Jack-Aaron/crastinate-pro">Show HN: Crastinate Pro – a to-do app made to help procrastinate more</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by powerback · github.com · <a class="discuss" href="https://news.ycombinator.com/item?id=50942740">discuss</a>
+    </p>
+<p class="lede">A Linux terminal to-do app for people who know they&#39;re going to put things off. That last command moves today&#39;s outstanding reminders to tomorrow, keeping their times. Paused tasks and suspended bundles stay put. The initial desktop target is Ubuntu 24.04 or newer with GNOME and a systemd user session. Run the installer as your regular user. It copies three scripts into ~/.local/bin , installs user units in ~/.config/systemd/user and enables a timer that checks once per minute. To try the CLI without setting up notifications, use bash install.sh --cli-only in place of the normal install step. This requires Linux, Bash, Python 3.10+ with SQLite, GNU coreutils and flock. It leaves any existing timer alone. If your shell can&#39;t find crast after reopening the terminal, add the PATH line above …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://free-tier-control-plane-production.up.railway.app/">Show HN: FusionAuth Experimental Agent Sandbox</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by mooreds · free-tier-control-plane-production.up.railway.app · <a class="discuss" href="https://news.ycombinator.com/item?id=50946743">discuss</a>
+    </p>
+<p class="lede">⚠️ Experimental. This sandbox control plane is not a supported FusionAuth product and is not covered by FusionAuth&#39;s bug bounty program . Don&#39;t use it for anything beyond demos, prototyping, or testing. An isolated FusionAuth tenant in seconds. No signup. Free-form anonymous use for 24h; claim it by signing in with FusionAuth to extend it to 14 days and unlock Tenant Manager + social IdPs. Sign in with FusionAuth to view the sandbox dashboard.</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://opengraph.githubassets.com/0ebc116deba18468cab34263e955f61643fb50ced889ffb4f530c0ea95ed7a9f/vharness/veriDSH" alt="Show HN: VeriDSH – DeepSeek Harness with a formally verified Rust kernel" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://github.com/vharness/veriDSH">Show HN: VeriDSH – DeepSeek Harness with a formally verified Rust kernel</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by Dd_nirvana · github.com · <a class="discuss" href="https://news.ycombinator.com/item?id=50950847">discuss</a>
+    </p>
+<p class="lede">DeepSeek Harness with a formally verified microkernel. veriDSH is an independent fork of DeepSeek Harness, a plugin-based framework for AI agents that read code, edit files and run commands. You hit Ctrl-C halfway through a batch of tool calls. One file has already changed. Another call is waiting for permission. You give the agent new instructions. What happens when the old permission callback finally returns? veriDSH rejects the late approval. It keeps the completed result and records a cancellation marker for the unfinished call. The next prompt contains both outcomes, so the model can see which work remains. You keep the DeepSeek Harness terminal, Web UI, providers and plugins. Inside the same process, vHarness runs as WebAssembly and enforces three rules. Use Node.js 24.22.3. You can …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html">Show HN: Which way should your coffee lid hole point?</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by msuvakov · suvakov.github.io · <a class="discuss" href="https://news.ycombinator.com/item?id=50952125">discuss</a>
+    </p>
+<p class="lede">Like any typical nerd, whenever I walk or drive with a fresh, hot coffee (before I start drinking it), I orient the hole perpendicular to the direction of motion: in naval terms, bearing 090 or 270. But is that truly optimal? Let’s vibe-code it with Claude: Brighter means more coffee on you. Dots mark the driest bearing on each side. Click to go there. Top: coffee height under the hole. Bottom: total lost. It leaks when the wave tops the lip.</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138">Nvidia&#39;s Smooth Profit Margins Deserve More Scrutiny</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by JumpCrisscross · wsj.com · <a class="discuss" href="https://news.ycombinator.com/item?id=50952722">discuss</a>
+    </p>
+  </article>
+    </div>
+  </section>
+
+  <nav class="pagination" aria-label="Pages">
+<a class="pg-arrow" href="page-7.html">‹</a><a href="index.html">1</a><a href="page-2.html">2</a><a href="page-3.html">3</a><a href="page-4.html">4</a><a href="page-5.html">5</a><a href="page-6.html">6</a><a href="page-7.html">7</a><span class="pg-current">8</span>
+<a href="page-9.html">9</a><a class="pg-arrow" href="page-9.html">›</a>  </nav>
+
+
+  <footer>
+    <p>Assembled automatically each day from <a href="https://news.ycombinator.com/">Hacker News</a> and <a href="https://lobste.rs/">lobste.rs</a>. Not affiliated with either.</p>
+    <p>127 stories · 8 cross-posts merged · 119 excerpts · 84 images</p>
+    <p><a href="https://github.com/JoaoCostaIFG/log-tail">Source code</a></p>
+  </footer>
+
+</div>
+</body>
+</html>

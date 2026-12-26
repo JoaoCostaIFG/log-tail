@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log Tail — Monday, December 14, 2026 — Page 10</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../style.css?v=85f37727">
+</head>
+<body>
+<div class="paper">
+
+  <header class="masthead">
+    <nav class="topbar">
+      <a href="../index.html">Front Page</a>
+      <a href="../index.html#archive">Archive</a>
+    </nav>
+    <h1><a class="masthead-link" href="../index.html">Log Tail</a></h1>
+    <p class="edition-line">
+      <span>Vol. I · No. 348</span>
+      <span>Monday, December 14, 2026</span>
+    </p>
+  </header>
+
+
+
+
+  <section id="front-page">
+    <h2 class="section-title">Page 10</h2>
+    <div class="columns">
+  <article class="story">
+<img class="thumb" src="https://joshua.hu/assets/img/social/setting-dhcp-dns-server-funbox-softathome-router.png" alt="Setting the DHCP DNS server on a Funbox (SoftAtHome) router" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router">Setting the DHCP DNS server on a Funbox (SoftAtHome) router</a></h3>
+    <p class="dateline"><span class="badge">L</span>      1 points · by robalex · joshua.hu · <a class="discuss" href="https://lobste.rs/s/igdxqf/setting_dhcp_dns_server_on_funbox">discuss</a>
+    </p>
+<p class="lede">I am blessed to be using Orange’s “Funbox” router, which is a SoftAtHome-based router that hands out its own address as the DNS server over DHCP. The web UI has no way to change this, and attempting to set it by writing to DHCPv4.Server.Pool.default through the JSON-RPC API at /ws failed with error 13, “Permission denied”. However, as it turns out, there is a way to set the DNS servers: it’s just hidden from the UI. Well, either that, or this is a mass assignment vulnerability in the router. In the router’s admin panel you can set a few DHCP parameters: the Funbox’s own IP address, the LAN subnet mask, and the first and last addresses of the pool. Notably, there’s no field for the DNS servers. Saving those settings sends: which succeeds. Note, the context ID is just a token retrieved …</p>  </article>
+    </div>
+  </section>
+
+  <nav class="pagination" aria-label="Pages">
+<a class="pg-arrow" href="2026-12-14-p9.html">‹</a><a href="2026-12-14.html">1</a><a href="2026-12-14-p2.html">2</a><a href="2026-12-14-p3.html">3</a><a href="2026-12-14-p4.html">4</a><a href="2026-12-14-p5.html">5</a><a href="2026-12-14-p6.html">6</a><a href="2026-12-14-p7.html">7</a><a href="2026-12-14-p8.html">8</a><a href="2026-12-14-p9.html">9</a><span class="pg-current">10</span>
+  </nav>
+
+
+  <footer>
+    <p>Assembled automatically each day from <a href="https://news.ycombinator.com/">Hacker News</a> and <a href="https://lobste.rs/">lobste.rs</a>. Not affiliated with either.</p>
+    <p>137 stories · 2 cross-posts merged · 122 excerpts · 81 images</p>
+    <p><a href="https://github.com/JoaoCostaIFG/log-tail">Source code</a></p>
+  </footer>
+
+</div>
+</body>
+</html>

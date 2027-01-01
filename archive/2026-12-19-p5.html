@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log Tail — Saturday, December 19, 2026 — Page 5</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../style.css?v=85f37727">
+</head>
+<body>
+<div class="paper">
+
+  <header class="masthead">
+    <nav class="topbar">
+      <a href="../index.html">Front Page</a>
+      <a href="../index.html#archive">Archive</a>
+    </nav>
+    <h1><a class="masthead-link" href="../index.html">Log Tail</a></h1>
+    <p class="edition-line">
+      <span>Vol. I · No. 353</span>
+      <span>Saturday, December 19, 2026</span>
+    </p>
+  </header>
+
+
+
+
+  <section id="front-page">
+    <h2 class="section-title">Page 5</h2>
+    <div class="columns">
+  <article class="story">
+    <h3 class="headline"><a href="https://seriot.ch/security/macos_securityd_system.html">macOS securityd hands the System keychain master key to any process</a></h3>
+    <p class="dateline"><span class="badge">L</span>      41 points · by videah · seriot.ch · <a class="discuss" href="https://lobste.rs/s/qfliod/macos_securityd_hands_system_keychain">discuss</a>
+    </p>
+<p class="lede">A local process can obtain the System keychain master key from securityd through the legacy CSSM keychain API, calling CSSM_DeriveKey with cred = NULL . The call succeeds without a prompt, including for non-admin and sandboxed callers. The recovered key enables offline decryption of System keychain items. poc1 extracts the master key from securityd and writes it to stdout. Pipe it to xxd or hexdump -C to see the key bytes. Note that poc1 won&#39;t work when run from a TCC-protected directory such as ~/Downloads or ~/Desktop ), so use /tmp/ for instance. Chain poc1 straight into poc2 to decrypt the wifi passwords out of the keychain file. The same key opens every password item and private key in the keychain. Note that poc2 doesn&#39;t even call securityd . No caller should be able to extract a …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://lwn.net/SubscriberLink/1113183/274435b7696666a2/">Git prepares for its 3.0 release</a></h3>
+    <p class="dateline"><span class="badge">L</span>      39 points · by calvin · lwn.net · <a class="discuss" href="https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release">discuss</a>
+    </p>
+<p class="lede">Junio C. Hamano announced the second release candidate for Git v2.98.0 on December 15. The new version adds a number of new features, and includes a good amount of preparatory work for version 3.0 , which has been planned for some time. That plan includes making SHA-256 hashes the default, a change that the ecosystem may not be ready for. Hamano intends to make one more release in the 2.x series: version 2.99, in April 2027. The project jumped directly from the 2.56 series to 2.98.0 as a way to signal that the 2.x series is nearing its end. The 2.99 series is planned to be a long-term-support release, for projects that are unable or unwilling to adopt the breaking changes that 3.0 imposes. 3.0 is to be released at the same time as 2.99. The Git project has had plans to move away from …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://ploum.net/files/lastaccessed2022.png" alt="5 years and 100Gb of offline web browsing" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://ploum.net/2026-12-17-5years-offpunk.html">5 years and 100Gb of offline web browsing</a></h3>
+    <p class="dateline"><span class="badge">L</span>      38 points · by robalex · ploum.net · <a class="discuss" href="https://lobste.rs/s/fwhrhu/5_years_100gb_offline_web_browsing">discuss</a>
+    </p>
+<p class="lede">Exactly 5 years ago, I implemented offline support to the AV-98, the original Gemini browser. A few weeks later, after renaming the project &#34;offpunk&#34;, I would experiment by adding support for http and try to parse html. I didn’t expect much but, against all odds, it worked. It even worked so well that I would soon start to use offpunk for all my web reading and RSS subscriptions. In fact, I only use a &#34;true&#34; browser (Librewolf in my case) when I need to use a web application. I sometimes rely on &#34;open url&#34; to open the current offpunk page in Librewolf if the content is not displayed well but, more than often, I skip those pages. Which means that, for the last 5 years, all my web/gemini/gopher browsing has been saved in my cache. And I’ve kept that cache nearly intact (I’ve removed 18,2Gb …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/">Discord: Enabling Project Phoenix</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      28 points · by aadishv · ashwinnaren.com · <a class="discuss" href="https://news.ycombinator.com/item?id=50962124">discuss</a>
+    </p>
+<p class="lede">This will probably be obsolete before I write a proper post, but Project Phoenix is being rolled out to Nitro users. For us poors who don’t pay, it’s still on the device – we only need to enable it. On Macs it is located in $HOME/Library/Application Support/discord/phoenix-*/Discord.app . On Windows, I suspect it’s in %APPDATA%\discord\ .. Launching Phoenix instantly redirects you to the legacy app. On Macs you can bypass this by creating ~/Library/Application Support/discord/launcher_settings.toml (I’m guessing Windows and Linux have the same relative path) with the following contents: This points the launcher at Phoenix rather than the regular client. Now Phoenix will open but kick you out unless your account has access. If you’re reading this post, it’s a fair assumption that you very …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://mlnews.fyi/og/default.png?v=2" alt="Show HN: ML News – Hacker News for machine learning related content" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://mlnews.fyi/">Show HN: ML News – Hacker News for machine learning related content</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      26 points · by FailMore · mlnews.fyi · <a class="discuss" href="https://news.ycombinator.com/item?id=50962553">discuss</a>
+    </p>
+<p class="lede">Turn research papers and agent sessions into visual slide explainers, live benchmark sheets, and a searchable Cloud library. Daily ML papers with visual explainers, researcher opinions, podcasts, and guides — plus live evals. Ask Claude, Codex, or Cursor to &#39;sdoc me a visual explainer of this paper&#39; or an eval comparison deck. Slides, charts, diagrams, and live tables in one doc.</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://vale.rocks/assets/og/posts/unicycle-guide.png" alt="The Interactive Guide to Unicycling" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://vale.rocks/posts/unicycle-guide">The Interactive Guide to Unicycling</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      25 points · by zdw · vale.rocks · <a class="discuss" href="https://news.ycombinator.com/item?id=50931450">discuss</a>
+    </p>
+<p class="lede">Unicycling is a fun and exciting activity, albeit one that is daunting at first evaluation. Let’s be blunt: unicycling is tricky . Even once you know the ins and outs, unicycling is more difficult than, say, riding a bicycle. Fundamentally, there is just more to it. It is a brilliant feeling though. Moving about directly under your own power. You drive down with your foot and it directly moves you forward. There is no disconnect. I love riding about on my unicycle just for the sake of it. To cruise down smooth asphalt in the coolness of night or to smash down a trail through a forest by unicycle is a pleasure uncaptured by any other experience in life. I’m a reasonably capable unicyclist, having ridden at events and on television multiple times, and have knowledge to share for beginner …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://opengraph.githubassets.com/2ddcc9880dd8ea314b219a37b7119726bfee66833aa2ddf07f284c39cddcc2e0/Leanmcp/papersolver" alt="Paper Simulation for Robotics" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://github.com/leanmcp/papersolver">Paper Simulation for Robotics</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      24 points · by dheerajmp · github.com · <a class="discuss" href="https://news.ycombinator.com/item?id=50913514">discuss</a>
+    </p>
+<p class="lede">Paper with creases for Newton : paper sheets are VBD cloth with a crease-plasticity model on every bending hinge; rigid tools (presses, pushers, flaps) are simulated by Skild AI&#39;s Steel solver and coupled to the paper through Newton&#39;s SolverCoupledProxy . Creases form where paper is folded past yield and held; they can also be pre-scored with a pattern. Everything runs on the GPU and records to video. Tested on an NVIDIA L4 (GCP g2-standard-12 , driver 580, CUDA 12.9 toolkit present but not needed), Python 3.12, newton main @ fb03fa2 (pinned), warp-lang 1.20.0. Two Franka arms handling paper. Each clip shows SolverPaper (ours) on the left and stock Newton VBD on the right, on the same mesh and paper stiffness. Click a clip for the full MP4. More robot scenes (card fold, waterbomb, Miura …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://weirdgloop.org/images/Weird%20Gloop%20square%20logo.png" alt="I think City Wikis could make the internet kinda fun again" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again">I think City Wikis could make the internet kinda fun again</a></h3>
+    <p class="dateline"><span class="badge">L</span>      22 points · by wcedmisten · weirdgloop.org · <a class="discuss" href="https://lobste.rs/s/htfge9/i_think_city_wikis_could_make_internet">discuss</a>
+    </p>
+<p class="lede">18 December 2026 · cookmeplox (Jonathan Lee) Hear me out. What if there was something kinda like Wikipedia, but for all the little things in [New York City]? You might be wondering what the heck would go on a “city wiki” that isn’t just on Wikipedia already. This is an extremely good question, and to answer it, I need to tell you about the greatest city wiki of all time . Davis, California! Quirky college town, like 90,000 people. DavisWiki was started by some UC Davis undergrads in 2004 , and over the next few years it became (imo) the most wildly successful experiment in online collaboration, ever. At its peak, about 70% of the city’s population visited the site regularly, and like 25,000 Davis residents (a quarter of the population!!) contributed something to the wiki. What did those …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://go.dev/doc/gopher/gopher5logo.jpg" alt="Go, 256-bit ECC, and Post-Quantum Cryptography" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://go.dev/blog/go-256ecc-pqc">Go, 256-bit ECC, and Post-Quantum Cryptography</a></h3>
+    <p class="dateline"><span class="badge">L</span>      22 points · by alurm · go.dev · <a class="discuss" href="https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography">discuss</a>
+    </p>
+<p class="lede">Filippo Valsorda (Geomys) and Neal Patel (Google) 17 December 2026 On December 2, 2026, the U.S. National Security Agency issued an advisory urging an immediate transition to post-quantum cryptography following recent cryptographic discoveries disclosed by frontier AI companies. The Go project has been working on enabling the transition to post-quantum cryptography for years, and we are in a good position to protect Go users. We recommend that developers update to Go 1.27.5 and Go 1.26.12 released on December 8, 2026. We encourage Go users to remain ready to update Go programs to the latest toolchains as they are released over the coming months. The security of the Go software supply chain rests on the Go Checksum Database . Its transparency log now carries both a legacy Ed25519 signature …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/">With Zen 6, AMD remains the memory-level parallelism champion</a></h3>
+    <p class="dateline"><span class="badge">L</span>      21 points · by fanf · lemire.me · <a class="discuss" href="https://lobste.rs/s/oazf8s/with_zen_6_amd_remains_memory_level">discuss</a>
+    </p>
+  </article>
+  <article class="story">
+<img class="thumb" src="https://femto.style/opengraph.png" alt="Show HN: Femto – Pico CSS rewritten as vanilla CSS" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://femto.style">Show HN: Femto – Pico CSS rewritten as vanilla CSS</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      21 points · by xd1936 · femto.style · <a class="discuss" href="https://news.ycombinator.com/item?id=50953660">discuss</a>
+    </p>
+<p class="lede">Link one stylesheet and plain HTML looks clean and readable: headings, text, links, buttons, forms, tables, cards, accordions, and modals are styled from their elements alone, with no classes needed. femto is plain CSS, with no Sass and no build step to use or customize it. dist/femto.min.css holds all of femto in one file, with no JavaScript. Skip long, hard-to-read strings of class names and style your HTML elements directly. Using the right elements instead of a sea of &lt;div&gt; tags enhances SEO, accessibility, and readability. femto picks each color with CSS&#39;s light-dark() , so it follows the visitor&#39;s system setting ( prefers-color-scheme ) without JavaScript. data-theme chooses a scheme for the whole page or for one element. Font sizes and spacings step up at each breakpoint, from xs …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://johnlian.net/posts/wingdex/featured-collage.jpg" alt="Is This a Pigeon? (×300)" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://johnlian.net/posts/wingdex/">Is This a Pigeon? (×300)</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      20 points · by jlian · johnlian.net · <a class="discuss" href="https://news.ycombinator.com/item?id=50923654">discuss</a>
+    </p>
+<p class="lede">About a year ago, I was taking bird photos at sunrise at Montrose Point Bird Sanctuary in Chicago when a guy with a big lens asked if I’d seen anything cool. I told him: I just take the pictures and figure it out later, so I have no idea what I’ve seen. Me too. You know it’s called reverse birding , right? Normally people go out with an idea of what birds they want to see and then check them off, but what we do is the opposite, like we do the checklist after getting the pictures. So that makes it reverse . He said it with so much confidence, I thought it had to be a real thing. When I got home, I looked up whether there were any “reverse birding” apps, only to find out nobody actually uses the term . The closest match was a 2012 blog post calling it “shoot first, ask questions later” …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://twitter.com/Jwestrob/status/2133940936669581496">Claude Conjectures copies unpublished results, and presents them as its own</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      20 points · by u1hcw9nx · twitter.com · <a class="discuss" href="https://news.ycombinator.com/item?id=50964415">discuss</a>
+    </p>
+  </article>
+  <article class="story">
+<img class="thumb" src="https://blog.jetbrains.com/wp-content/uploads/2026/12/Junie-Qwen4-12GB.jpg" alt="Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local/">Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      18 points · by GordonS · blog.jetbrains.com · <a class="discuss" href="https://news.ycombinator.com/item?id=50964502">discuss</a>
+    </p>
+<p class="lede">A couple of weeks ago, we shared how we got Inkling-2-Mini running with a 500K-token context window on a 16 GB GPU . Now we’ve brought Qwen4-35B-A3B (35B total parameters, 3B active) and Inkling-2-Mini down to 12 GB NVIDIA GPUs – with up to a 500K-token context window and full FP8 coding quality. Qwen4 reaches up to 4,410 / 167 tok/s (prefill / decode) on a 12 GB RTX 4070 SUPER , up to 6,869 / 324 tok/s on a 16 GB RTX 5070 Ti , and 321 tok/s decode on a 24 GB RTX 3090 – while keeping system RAM under 20 GiB even at long context. Everything we describe here is available to try in Junie Local today as an early preview, powered by our optimized Strata fork on NVIDIA GPUs and Splash on macOS. To put the memory and speed jump into perspective, here is how Qwen4-35B-A3B compares across engines …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt">The resurrection of StaLIN</a></h3>
+    <p class="dateline"><span class="badge">L</span>      16 points · by Bunny351 · call-with-current-continuation.org · <a class="discuss" href="https://lobste.rs/s/09vro8/resurrection_stalin">discuss</a>
+    </p>
+  </article>
+    </div>
+  </section>
+
+  <nav class="pagination" aria-label="Pages">
+<a class="pg-arrow" href="2026-12-19-p4.html">‹</a><a href="2026-12-19.html">1</a><a href="2026-12-19-p2.html">2</a><a href="2026-12-19-p3.html">3</a><a href="2026-12-19-p4.html">4</a><span class="pg-current">5</span>
+<a href="2026-12-19-p6.html">6</a><a href="2026-12-19-p7.html">7</a><a href="2026-12-19-p8.html">8</a><a href="2026-12-19-p9.html">9</a><a class="pg-arrow" href="2026-12-19-p6.html">›</a>  </nav>
+
+
+  <footer>
+    <p>Assembled automatically each day from <a href="https://news.ycombinator.com/">Hacker News</a> and <a href="https://lobste.rs/">lobste.rs</a>. Not affiliated with either.</p>
+    <p>133 stories · 4 cross-posts merged · 127 excerpts · 90 images</p>
+    <p><a href="https://github.com/JoaoCostaIFG/log-tail">Source code</a></p>
+  </footer>
+
+</div>
+</body>
+</html>

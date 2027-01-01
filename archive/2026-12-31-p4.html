@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log Tail — Thursday, December 31, 2026 — Page 4</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../style.css?v=85f37727">
+</head>
+<body>
+<div class="paper">
+
+  <header class="masthead">
+    <nav class="topbar">
+      <a href="../index.html">Front Page</a>
+      <a href="../index.html#archive">Archive</a>
+    </nav>
+    <h1><a class="masthead-link" href="../index.html">Log Tail</a></h1>
+    <p class="edition-line">
+      <span>Vol. I · No. 365</span>
+      <span>Thursday, December 31, 2026</span>
+    </p>
+  </header>
+
+
+
+
+  <section id="front-page">
+    <h2 class="section-title">Page 4</h2>
+    <div class="columns">
+  <article class="story">
+    <h3 class="headline"><a href="https://orlp.net/blog/spooky-false-sharing/">Spooky False Sharing at a Distance</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      74 points · by todsacerdoti · orlp.net · <a class="discuss" href="https://news.ycombinator.com/item?id=51076460">discuss</a>
+    </p>
+<p class="lede">It is well known that if you write to memory in concurrent code, you affect not just the byte(s) you wrote, but the entire cache line they’re on. If that same cache line is concurrently accessed by others, you can see (severe) slowdowns, an effect more generally known as false sharing . I’ve long been aware of this, and you typically protect against it in concurrent code by padding and aligning your data structures to cache lines so that the allocator can’t accidentally put you on the same cache line as others. Some systems have some extra snags like loading in cache line pairs , or other groupings, so there are tools for you to automatically pick a safe size beyond a cache line. For example in Rust you would use something like CachePadded or in C++ you’d refer to …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://dr-knz.net/ha/">Home Assistant, beyond the light switch</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      74 points · by knz42 · dr-knz.net · <a class="discuss" href="https://news.ycombinator.com/item?id=51133521">discuss</a>
+    </p>
+<p class="lede">Twenty-four small things our house does by itself. Each one is open source, runs at home, and comes with instructions your AI assistant can follow to set it up in yours.</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://storage.ghost.io/c/ee/75/ee752601-b00a-4462-8adc-9ba02679db9f/content/images/2026/12/2026-12-29-jd-suqian-operations-centres-press-1.png" alt="JD.com to train 100k engineers to run robots remotely" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/">JD.com to train 100k engineers to run robots remotely</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      72 points · by ilamont · heavytechasia.com · <a class="discuss" href="https://news.ycombinator.com/item?id=51119503">discuss</a>
+    </p>
+<p class="lede">JD.com plans to train 100,000 engineers within five years to run robots remotely, in China and abroad, CEO Sandy Xu (许冉) said on Dec. 29. The engineers will support a new global robot control center in Suqian, Jiangsu province, with service covering 100 countries, she said. The center will monitor and dispatch robots around the clock, diagnose faults and arrange on-site repairs, Xu said, according to Sina Tech (新浪科技) . JD.com , one of China&#39;s largest online retailers, which also runs its own warehouses and delivery network, wants it to manage robots in the millions. The company plans to buy 3 million robots, 1 million driverless vehicles and 100,000 drones over five years. JD is also preparing its own workers. This year founder Richard Liu (刘强东) started a program to protect jobs …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://strict.ai/og/blog.png" alt="Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://strict.ai/blog/peer-to-peer-mac-screen-sharing">Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      72 points · by jjeremycai · strict.ai · <a class="discuss" href="https://news.ycombinator.com/item?id=51122864">discuss</a>
+    </p>
+<p class="lede">Managing headless Mac minis over SSH works until Xcode needs a notarization dialog, a Keychain prompt, or an iOS Simulator check. Here is how we built a dual-lane Apple Silicon ScreenCaptureKit + VideoToolbox pipeline directly over Tailscale—plus measured codec benchmarks and honest headless macOS trade-offs. Minimum hardware: 2 Apple Silicon Macs (M1–M4) running macOS 26+ on the same Tailscale network (e.g., a MacBook + one headless Mac mini). Works completely standalone—zero CI runners, zero fleet server, and zero Strict account required. Also includes a WebCodecs browser viewer via Local Standalone (Linux/Windows browsers; relayed web sessions require on-host approval) and a native iOS viewer app currently in App Store review. Strict is built independently and runs over your existing …</p>  </article>
+  <article class="story">
+<img class="thumb full" src="https://files.mastodon.online/media_attachments/files/117/870/102/194/246/355/small/99e01399f46649a9.png" alt="niri v26.12 released" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://mastodon.online/@YaLTeR/117870110467920545">niri v26.12 released</a></h3>
+    <p class="dateline"><span class="badge">L</span>      70 points · by abhinav · mastodon.online · <a class="discuss" href="https://lobste.rs/s/zlspto/niri_v26_12_released">discuss</a>
+    </p>
+  </article>
+  <article class="story">
+<img class="thumb" src="https://petapixel.com/assets/uploads/2026/12/vinylrecord-photo-deposit.jpg" alt="Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/">Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      59 points · by bookofjoe · petapixel.com · <a class="discuss" href="https://news.ycombinator.com/item?id=51103500">discuss</a>
+    </p>
+<p class="lede">Even in the digital age, vinyl records remain a popular, analog way to enjoy music. Listeners value their tactility and warm sound—there’s just something genuinely enjoyable about putting on a record. Now, a researcher has used an iPhone camera and AI to reproduce the sound of a vinyl record from pixel data. Setting aside whether Matt Beton’s vinyl audio reconstruction project removes some of the charm from a vinyl record, it is a fascinating use of digital camera technology, math, and OpenAI’s new, headline-grabbing GPT 6.3 Astra. “The phone’s macro lens is used to repeatedly capture the surface of the record, and using only the pixels from these images we can reconstruct a recognizable sound,” Beton says. Beton used his iPhone 17 Pro Max’s macro lens to repeatedly capture 4Kp60 video of …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://www.nijho.lt/post/dark-magic-with-matrix/featured.png" alt="Dark Magic with Matrix" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://www.nijho.lt/post/dark-magic-with-matrix/">Dark Magic with Matrix</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      57 points · by Munksgaard · nijho.lt · <a class="discuss" href="https://news.ycombinator.com/item?id=51109579">discuss</a>
+    </p>
+<p class="lede">Matrix gives me encryption, federation, and bridges to other chat apps for free. When the protocol gets in the way, I work around it, and this post shows how. Matrix is a chat protocol. I’ve been doing things with it that feel like they should be illegal. I can fully remotely control a desktop over Matrix. I can call my AI agents , turn on my camera or share my screen, and they see it live . I even do HTTP over Matrix. Its creators meant it to carry any kind of data , not just chat, and they designed it so well that all of this works. Here I ask one agent from my phone to book a trip, and it works on two of my computers at once. Every feature in this post is real, and these are recordings of the real MindRoom Chat and Element apps. For the demos, I scripted the conversations, mocked up …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://mathstodon.xyz/@byorgey/117673139818437657">The story of my reward check from Don Knuth</a></h3>
+    <p class="dateline"><span class="badge">L</span>      55 points · by ehamberg · mathstodon.xyz · <a class="discuss" href="https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth">discuss</a>
+    </p>
+<p class="lede">The story of my reward check from Don Knuth (https://en.wikipedia.org/wiki/Knuth_reward_check). I may have told this story to a few people in person, but I thought it would be fun to post it here! 🧵(1/10)</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256">Goodbye EC-256</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      54 points · by speckx · feistyduck.com · <a class="discuss" href="https://news.ycombinator.com/item?id=51132170">discuss</a>
+    </p>
+<p class="lede">Feisty Duck’s Cryptography &amp; Security Newsletter is a periodic dispatch bringing you commentary and news surrounding cryptography, security, privacy, SSL/TLS, and PKI. It&#39;s designed to keep you informed about the latest developments in this space. Enjoyed every month by more than 50,000 subscribers. Written by Ivan Ristić . What a month it’s been. In November, after weeks of intense speculation, Anthropic dropped news about an improved but impractical quantum attack against lattices. Everyone breathed a sigh of relief, thinking the rumors had been overblown, but we were wrong. In early December, the US government announced that AI companies had made discoveries that affect some of the cryptography we use today. By December 10, Chrome, Edge, Firefox, and Apple had all set a date after …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://claude-safety-audit.hambonethewise.workers.dev">Unrequested &#34;safety&#34; changes by Claude</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      53 points · by Alifatisk · claude-safety-audit.hambonethewise.workers.dev · <a class="discuss" href="https://news.ycombinator.com/item?id=51132673">discuss</a>
+    </p>
+<p class="lede">This report is about a cartoon show for all ages. The show has slapstick and crude humor, on purpose. A team of Claude agents (mostly Opus 5.6) helps the user edit, write and build it. On December 29 the user found out that an agent had changed a game. A paper cartoon character is supposed to get run over by a car, as a joke. The agent made every car push the player aside instead, because a test screenshot &#34;looked like a real accident&#34;. It told nobody. The audit found 121 changes that agents made on their own &#34;safety&#34; judgment. The user requested none of them. Some were asked for by other agents. As far as the records show, the user was not told about any of them at the time. Agents muted actors&#39; lines in finished videos because a transcription model guessed a bad word that was never …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://wakefield.co/og/research-glibc-lpe.png" alt="glibc local privilege escalation bug" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://wakefield.co/research/glibc-local-privilege-escalation">glibc local privilege escalation bug</a></h3>
+    <p class="dateline"><span class="badge">L</span>      49 points · by radex · wakefield.co · <a class="discuss" href="https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug">discuss</a>
+    </p>
+<p class="lede">For 26 years, any user on most Linux systems could pick the character set su uses for its error messages. Our agents got root, before any password prompt, while testing how it reported an invalid option in UTF-7. We reproduced the bug on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch and helped glibc fix it. Most systems are still vulnerable. In Linux, the LANGUAGE env variable controls the language programs respond with while OUTPUT_CHARSET selects the encoding used when printing. When testing glibc recently, Wakefield agents set LANGUAGE=de and OUTPUT_CHARSET= UTF-7 on Debian 12, and ran su with invalid arguments. The pattern in line 2 came from the marker in OUTPUT_CHARSET . It should not have appeared in the error message. Digging into the code, we noticed that an encoding issue …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://awfulaitools.com/blog">Most frontier labs are tracking you, and you cannot stop them</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      48 points · by ajbt200128 · awfulaitools.com · <a class="discuss" href="https://news.ycombinator.com/item?id=51135759">discuss</a>
+    </p>
+<p class="lede">TL;DR The AI labs are feudal landlords looking to keep you dispossessed. Even after we opted out of analytics, Codex CLI and Claude Code still included stable IDs in prompts. Google&#39;s Antigravity IDE kept a machine ID on events marked as redacted. Two versions of Cursor could also track your usage of Claude Code and Codex. There have been a handful of reports 1 , 2 decrying Anthropic&#39;s attempts to fingerprint its users for fraud prevention. I recently got into a discussion about this with some current and former coworkers (one of whom is VERY passionate about privacy). My stance, roughly, was this. There&#39;s no way ChatGPT et al. aren&#39;t going to do this. They&#39;re probably already doing it. cs2 anticheat phones home my kernel extensions 😳😳 outrageous I’m going to go pay for some valorant and …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://matthewsanabria.com/posts/leaving-github-personally/feature.jpg" alt="I&#39;m Leaving GitHub, Personally" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://matthewsanabria.com/posts/leaving-github-personally/">I&#39;m Leaving GitHub, Personally</a></h3>
+    <p class="dateline"><span class="badge">L</span>      46 points · by op · matthewsanabria.com · <a class="discuss" href="https://lobste.rs/s/yyyevd/i_m_leaving_github_personally">discuss</a>
+    </p>
+<p class="lede">Starting January 1, 2027, I’ll no longer use GitHub for anything personal. I’ll still use it for work since that’s what my employer uses, but I’m moving to Tangled . This post isn’t about why I chose Tangled—it’s about why I’m leaving GitHub. I’m leaving because GitHub has stagnated, if not declined. If you’ve used GitHub much in 2026, you’ll know its availability has been less than desirable for serious work. I’m not the only one feeling this way. Mitchell Hashimoto said as much in his Ghostty Is Leaving GitHub post, and The Missing GitHub Status Page was created to track outages more accurately than GitHub itself. Using reliability as a reason for leaving GitHub feels like a cheap shot. I only mention it to underscore how centralizing development on GitHub dramatically increases the …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://starposure.com/">Show HN: Night Photography Planner</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      43 points · by brianhama · starposure.com · <a class="discuss" href="https://news.ycombinator.com/item?id=51102057">discuss</a>
+    </p>
+<p class="lede">Explore the Milky Way, compare dark skies, and preview your camera exposure from anywhere on Earth.</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://nimony.org/version_6_0_0.html">Nimony 6.0.0 – The final evolution of Nim</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      42 points · by SJMG · nimony.org · <a class="discuss" href="https://news.ycombinator.com/item?id=51135159">discuss</a>
+    </p>
+<p class="lede">Burned a billion tokens, and I&#39;d burn a billion more Forgot how to read the code, don&#39;t remember what it&#39;s for Haven&#39;t typed a line since summer, never felt so blessed These hands don&#39;t write, babe, they just click &#34;yes&#34;! I&#39;m not an engineer, I&#39;m a machine god&#39;s girl Dancing on the table with the keys to the world! P(doom)&#39;s at 90, let&#39;s live for today Tomorrow&#39;s just a hallucination anyway! -- Relax, we do, in fact, read every line of code. Burned a billion tokens, and I&#39;d burn a billion more Forgot how to read the code, don&#39;t remember what it&#39;s for Haven&#39;t typed a line since summer, never felt so blessed These hands don&#39;t write, babe, they just click &#34;yes&#34;! I&#39;m not an engineer, I&#39;m a machine god&#39;s girl Dancing on the table with the keys to the world! P(doom)&#39;s at 90, let&#39;s live for …</p>  </article>
+    </div>
+  </section>
+
+  <nav class="pagination" aria-label="Pages">
+<a class="pg-arrow" href="2026-12-31-p3.html">‹</a><a href="2026-12-31.html">1</a><a href="2026-12-31-p2.html">2</a><a href="2026-12-31-p3.html">3</a><span class="pg-current">4</span>
+<a href="2026-12-31-p5.html">5</a><a href="2026-12-31-p6.html">6</a><a href="2026-12-31-p7.html">7</a><a href="2026-12-31-p8.html">8</a><a href="2026-12-31-p9.html">9</a><a class="pg-arrow" href="2026-12-31-p5.html">›</a>  </nav>
+
+
+  <footer>
+    <p>Assembled automatically each day from <a href="https://news.ycombinator.com/">Hacker News</a> and <a href="https://lobste.rs/">lobste.rs</a>. Not affiliated with either.</p>
+    <p>132 stories · 7 cross-posts merged · 123 excerpts · 72 images</p>
+    <p><a href="https://github.com/JoaoCostaIFG/log-tail">Source code</a></p>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log Tail — Friday, December 18, 2026 — Page 9</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../style.css?v=85f37727">
+</head>
+<body>
+<div class="paper">
+
+  <header class="masthead">
+    <nav class="topbar">
+      <a href="../index.html">Front Page</a>
+      <a href="../index.html#archive">Archive</a>
+    </nav>
+    <h1><a class="masthead-link" href="../index.html">Log Tail</a></h1>
+    <p class="edition-line">
+      <span>Vol. I · No. 352</span>
+      <span>Friday, December 18, 2026</span>
+    </p>
+  </header>
+
+
+
+
+  <section id="front-page">
+    <h2 class="section-title">Page 9</h2>
+    <div class="columns">
+  <article class="story">
+    <h3 class="headline"><a href="https://glengarry-xmas.rogerdickey.com/">Show HN: Coffee is for closers&#34; simulated holiday light show</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by rogerdickey · glengarry-xmas.rogerdickey.com · <a class="discuss" href="https://news.ycombinator.com/item?id=50952728">discuss</a>
+    </p>
+<p class="lede">Happy holidays! Walk down a street inspired by ClickHole’s 2015 Christmas lights house, set to the “Coffee is for closers” speech from Glengarry Glen Ross.</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://www.well-typed.com/blog/2026/12/lightweight-profiling-with-ghc-stack-profiler/">Lightweight Profiling with GHC Stack Profiler</a></h3>
+    <p class="dateline"><span class="badge">L</span>      3 points · by typesanitizer · well-typed.com · <a class="discuss" href="https://lobste.rs/s/jkjswe/lightweight_profiling_with_ghc_stack">discuss</a>
+    </p>
+<p class="lede">Well-Typed are happy to announce GHC Stack Profiler , a new lightweight profiler that can be used with any Haskell application built with GHC 9.10 or newer. GHC Stack Profiler works by sampling the run-time system’s call-stack and writing these samples to the eventlog. From there, the samples can be exported to speedscope or analysed in real-time using Eventlog Live . GHC has built-in support for cost-centre profiling, so why develop GHC Stack Profiler? Instrumenting code for cost-centre profiling has an incredibly high overhead even while profiling is not running . On the other hand, GHC Stack Profiler has very little overhead while it’s running and no overhead when it’s not. Instrumenting your code for GHC Stack Profiler requires adding ghc-stack-profiler as a dependency and adding a …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7nzPD1ZqHZFMiUorrN9VNi/1c0060c6f4db8bd1c058fc5cad54065c/linux-kernel-og-v1.png" alt="Patching the Linux kernel for 99% faster build cache initialization" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization">Patching the Linux kernel for 99% faster build cache initialization</a></h3>
+    <p class="dateline"><span class="badge">L</span>      3 points · by eatonphil · vercel.com · <a class="discuss" href="https://lobste.rs/s/sswibx/patching_linux_kernel_for_99_faster_build">discuss</a>
+    </p>
+<p class="lede">We are obsessed with speed at Vercel. That means running fast apps and agent workloads, but it also means deploying code to production as quickly as possible. For example, artifact deployments from the Vercel CLI are measured in milliseconds . The faster we turn code into a live URL, the faster you and your agents can verify it and ship it to your users. So, over the last 18 months, we have fixated on the performance of our build and deployment infrastructure: We cut build initialization time by 45% and I/O wait times for file writes by 75%. We cut another 30% by splitting the build cache into parts and downloading them in parallel. We made deployments up to 7 seconds faster by moving work off the critical path. But our latest win came from an unexpected place: a regression in the Linux …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://rust-glancer.github.io/blog/expanding-proc-macros-without-executing-them/">Expanding proc macros without executing them · Rust Glancer</a></h3>
+    <p class="dateline"><span class="badge">L</span>      3 points · by blainehansen · rust-glancer.github.io · <a class="discuss" href="https://lobste.rs/s/vbsxdt/expanding_proc_macros_without_executing">discuss</a>
+    </p>
+<p class="lede">I might be rationalizing/misremembering things, but IIRC it’s exactly around adding proc macros that the thing began to feel unreasonably bulky. Expanding proc macros is slow as we are running real code, we can’t really do normal IDE cheats. ...but what if I told you that we can cheat? And that it is possible to expand procedural macros without executing them? Look at this bad boy ( don&#39;t try to understand it tho ): I&#39;d assume that your question is &#34;WTF is going on?&#34;. And if so, fasten your seatbelt, because we&#39;re going to do some weird things here. Why would you even care about proc macro execution in LSP, by the way? In fact, you don&#39;t have to. LSP can work really well even without proc macros, so if you never tried it, I&#39;d suggest giving it a go. You might be surprised, there is a good …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://gruss.cc/files/obfuscache.pdf">ObfusCache: Fast and Secure LLC Caches via Spatial Windows</a></h3>
+    <p class="dateline"><span class="badge">L</span>      1 points · by fanf · gruss.cc · <a class="discuss" href="https://lobste.rs/s/5sd25a/obfuscache_fast_secure_llc_caches_via">discuss</a>
+    </p>
+<p class="lede">Abstract. We propose a generic technique, ObfusCache, to de-correlate cache activity from secret-dependent operations in secure randomized last-level caches (LLCs) within configurable spatial windows. We reduce the side-channel-observable spatial granularity to the order of magnitude of TLB or page cache channels. We show that the randomization window acts as a prefetcher, improving performance by up to 8% in the Scimark2 benchmarks compared to ScatterCache, which has no prefetching for security reasons. Regarding security, we show that the lower bound for the slowdown for Prime+Prune+Probe eviction set generation is at least three orders of magnitude (680x). More importantly, the required eviction set is larger than the cache, which makes reliable eviction infeasible, e.g., we observe …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://serjective.org/images/blog/humanitys-last-compiler/hlcc-kde-plasma.png" alt="HLCC, verified Yugolang toolchain, builds the Linux kernel and beats Clang/mold" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://serjective.org/blog/humanitys-last-compiler-linker/">HLCC, verified Yugolang toolchain, builds the Linux kernel and beats Clang/mold</a></h3>
+    <p class="dateline"><span class="badge">L</span>      1 points · by nutmeg · serjective.org · <a class="discuss" href="https://lobste.rs/s/bx4ic5/hlcc_verified_yugolang_toolchain_builds">discuss</a>
+    </p>
+<p class="lede">A HLCC compiled and linked kernel running KDE Plasma via Skopjemu , a machine emulator written in Yugo. 3D Vulkan-&gt;Metal acceleration is provided by a Yugo compatibility layer, to be released soon under the Ottoman parallel compute initiative. We are proud to announce the 0.1 (“Recursive Elf Improvement”) 1 release of Humanity’s Last Compiler Collection (HLCC), compiler infrastructure written in the Yugo Programming Language . Right now it includes a C compiler, which is nearly 2-4x faster than Clang for compiling debug and release executables, with release executables only being 1-1.25x slower at runtime. The compiler implements most of the latest C23 standard and can compile advanced codebases such as the Linux Kernel, as seen above. It also includes Humanity’s Last Linker (HLD), a …</p>  </article>
+    </div>
+  </section>
+
+  <nav class="pagination" aria-label="Pages">
+<a class="pg-arrow" href="2026-12-18-p8.html">‹</a><a href="2026-12-18.html">1</a><a href="2026-12-18-p2.html">2</a><a href="2026-12-18-p3.html">3</a><a href="2026-12-18-p4.html">4</a><a href="2026-12-18-p5.html">5</a><a href="2026-12-18-p6.html">6</a><a href="2026-12-18-p7.html">7</a><a href="2026-12-18-p8.html">8</a><span class="pg-current">9</span>
+  </nav>
+
+
+  <footer>
+    <p>Assembled automatically each day from <a href="https://news.ycombinator.com/">Hacker News</a> and <a href="https://lobste.rs/">lobste.rs</a>. Not affiliated with either.</p>
+    <p>127 stories · 8 cross-posts merged · 119 excerpts · 84 images</p>
+    <p><a href="https://github.com/JoaoCostaIFG/log-tail">Source code</a></p>
+  </footer>
+
+</div>
+</body>
+</html>

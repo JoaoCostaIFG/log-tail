@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log Tail — Monday, December 28, 2026 — Page 8</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../style.css?v=85f37727">
+</head>
+<body>
+<div class="paper">
+
+  <header class="masthead">
+    <nav class="topbar">
+      <a href="../index.html">Front Page</a>
+      <a href="../index.html#archive">Archive</a>
+    </nav>
+    <h1><a class="masthead-link" href="../index.html">Log Tail</a></h1>
+    <p class="edition-line">
+      <span>Vol. I · No. 362</span>
+      <span>Monday, December 28, 2026</span>
+    </p>
+  </header>
+
+
+
+
+  <section id="front-page">
+    <h2 class="section-title">Page 8</h2>
+    <div class="columns">
+  <article class="story">
+<img class="thumb" src="https://opengraph.githubassets.com/58f748098fccd9b2e6809f31e848d8ea653bea7afed186803f6a889664bc9d9b/hey-arofia/apricus-engine" alt="Show HN: Apricus – A new open-source browser engine" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://github.com/hey-arofia/apricus-engine">Show HN: Apricus – A new open-source browser engine</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      5 points · by atlaswithaheart · github.com · <a class="discuss" href="https://news.ycombinator.com/item?id=51083628">discuss</a>
+    </p>
+<p class="lede">Apricus Engine is an experimental browser engine written in Rust and C++20. It combines a cache-friendly arena DOM, a WHATWG HTML5 tokenizer and tree builder, a CSS parser with selector matching, cascade, and computed styles, a layout engine with formatting trees and box model geometry, a Cairo-based software renderer, and a small SDL2 preview shell behind a cxx FFI boundary. The DOM, HTML parsing, CSS style computation, and layout engine stacks are implemented and verified against the html5lib test suites and vendored Web Platform Tests fixtures alongside focused layout tests. The rendering pipeline is still driven by a hardcoded display list and is not yet connected to layout. Configure and build with CMake, then run the Rust and C++ test suites: See CONTRIBUTING.md for …</p>  </article>
+  <article class="story">
+<img class="thumb full" src="https://sameline.world/cards/lat/italy.jpg?v=896cf23f" alt="Show HN: Compare countries&#39; latitudes, longitudes, and sizes on many projections" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1428.a1">Show HN: Compare countries&#39; latitudes, longitudes, and sizes on many projections</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      5 points · by mrtksn · sameline.world · <a class="discuss" href="https://news.ycombinator.com/item?id=51085858">discuss</a>
+    </p>
+  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://lukasschwab.me/glint/">Show HN: Glint is faster and more extensible than golangci-lint</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      5 points · by lukasschwab · lukasschwab.me · <a class="discuss" href="https://news.ycombinator.com/item?id=51090456">discuss</a>
+    </p>
+<p class="lede">glint is a Go-defined metalinter — faster, less opinionated, and more extensible than golangci-lint . glint can be twice as fast as golangci-lint with a warm cache. Have your coding agent try it while you read this article: As I wrote 1 last year, customizable linting is one of Go&#39;s great strengths. This is truer now that coding agents simplify translating a verbal specification for a lint rule — “no passing nil loggers!” — into a reusable analyzer. How many of your AGENTS.md invectives could be linters? Why aren&#39;t they? Maybe because Go&#39;s most popular metalinter is easy to configure but not easy to extend. That post announced glint as an experiment in imagining an alternate future for Go linters. Since then, Go itself turned towards that future: the draft 1.28 release notes announce …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://www.axios.com/2026/12/27/cancer-vaccines-2026">Cancer treatments leapt forward in 2026</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      5 points · by brandonb · axios.com · <a class="discuss" href="https://news.ycombinator.com/item?id=51092652">discuss</a>
+    </p>
+  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://www.cs.cmu.edu/~fp/papers/clf04.pdf">CLF: A Dependent Logical Framework for Concurrent Computations (2004)</a></h3>
+    <p class="dateline"><span class="badge">L</span>      4 points · by calvin · cs.cmu.edu · <a class="discuss" href="https://lobste.rs/s/iwtypo/clf_dependent_logical_framework_for">discuss</a>
+    </p>
+  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://obeli.sk/blog/group-fsync/">SQLite with synchronous=NORMAL, without losing data</a></h3>
+    <p class="dateline"><span class="badge">L</span>      4 points · by tomas · obeli.sk · <a class="discuss" href="https://lobste.rs/s/lr4qz1/sqlite_with_synchronous_normal_without">discuss</a>
+    </p>
+<p class="lede">On a server, SQLite usually runs with synchronous = FULL , so every commit waits for an fsync . NORMAL skips that wait in WAL mode, but a power loss can then take back writes that clients were told had succeeded. The usual advice is to keep FULL and batch: pack many logical transactions into one physical one, and use savepoints or replay when one of them fails. Obelisk has done that since 2025 , but every batch still waits for the disk, and so does every workflow with a write in it. Determinism lets us go further. Obelisk is a runtime for durable workflows: it executes the workflow code in a deterministic sandbox and stores every step in SQLite. If a crash takes back the newest steps, replaying the workflow writes the same ones again. Only what the outside world has seen or supplied …</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://ilsilfverskiold.github.io/ocr-engine-evaluation/">Show HN: Benchmarking VLMs, APIs, Pipelines against small OCR models</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by ida-silver · ilsilfverskiold.github.io · <a class="discuss" href="https://news.ycombinator.com/item?id=51078377">discuss</a>
+    </p>
+  </article>
+  <article class="story">
+<img class="thumb" src="https://shipcard.blendlines.com/og.png?v=2" alt="Show HN: I made a tool to get better preview cards because I was sick of it" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://shipcard.blendlines.com/">Show HN: I made a tool to get better preview cards because I was sick of it</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by otterolie · shipcard.blendlines.com · <a class="discuss" href="https://news.ycombinator.com/item?id=51079270">discuss</a>
+    </p>
+<p class="lede">Paste a link to see its preview on 11 platforms, what is wrong with it, and whether search engines and AI assistants can read the page. Run this in your project folder, then open shipcard.html to see all 11 previews. Needs Node 22 or newer. First start your site with npm run dev , then run this in a second terminal. If your site starts on a different address, use that one.</p>  </article>
+  <article class="story">
+    <h3 class="headline"><a href="https://salarydata.info">Show HN: SalaryData – US wages adjusted for BEA cost-of-living and H-1B filings</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by lysanhu · salarydata.info · <a class="discuss" href="https://news.ycombinator.com/item?id=51080117">discuss</a>
+    </p>
+<p class="lede">Real Data · No Estimates · Updated Annually Salary data from official BLS OES and H-1B filing records. Search any job title and see exactly what employers pay. Top H-1B sponsors, highest-paying companies, and most-sponsored roles from 100,000+ DOL filings. Search certified base salaries by company and job role across Amazon, Google, Microsoft, and more. Citable national salary briefs with percentiles, multi-year trends, top states, and industries. Highest Paying States (Avg. across all occupations) All salary figures are sourced directly from government filings — no crowdsourcing, no estimates. Our data is refreshed annually from: Bureau of Labor Statistics occupational wages U.S. Dept. of Labor H-1B employer filings</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://img.transcribepod.app/s_501g4t6c4m5l3c/share.63dd08360d.png" alt="Show HN: TranscribePod – Editable podcast transcripts from links or MP3s" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://transcribepod.app/">Show HN: TranscribePod – Editable podcast transcripts from links or MP3s</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by guaguaguaxia · transcribepod.app · <a class="discuss" href="https://news.ycombinator.com/item?id=51080451">discuss</a>
+    </p>
+<p class="lede">30 FREE MINUTES ON SIGN-IN · CREATOR 6H · PRO 48H · STUDIO 108H Paste a Spotify, Apple Podcasts, YouTube podcast, RSS, or audio link to get an editable, timestamped transcript with AI chapters, summaries, show notes, translation, and Q&amp;A chat. Click timestamps to scrub the waveform, edit dialogue inline, batch-rename speakers, try all 5 AI workflows, and test 6 instant export formats right here. Go from an episode share link to edited transcript, chapters, show notes, and captions in three steps. Copy an episode link from Spotify, Apple Podcasts, YouTube podcasts, or an RSS feed—or type a show name directly in the input console. Our backend resolves the public audio stream and generates an accurate, line-by-line timestamped transcript with speaker labels. Click lines to edit, rename …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://repository-images.githubusercontent.com/1514243243/1e34f483-7f93-40dd-bb66-dc3bced40e3b" alt="Show HN: Snowmoon – A machine learning framework in LuaJIT" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://github.com/snowmoonml/snowmoonml">Show HN: Snowmoon – A machine learning framework in LuaJIT</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by cnmon · github.com · <a class="discuss" href="https://news.ycombinator.com/item?id=51081279">discuss</a>
+    </p>
+<p class="lede">Snowmoon is a machine learning framework for LuaJIT with tensors, automatic differentiation, neural network layers, and optimizers. It runs on CPU, NVIDIA CUDA, and Apple Metal with a subset of FP32 training operations. Prebuilt releases are distributed on GitHub Releases . Install Snowmoon on macOS ARM64 or Linux x86-64 without a compiler or LuaRocks. Release notes, checksums, and known limits are in RELEASE_NOTES.md . The source build checks for Git, GNU Make, a C compiler, and LuaRocks. The prebuilt installer and make install put snowmoon under ~/.local/bin by default. Add that directory to PATH if needed and run snowmoon doctor . See the CUDA and Apple Metal guides for GPU use. The LuaRocks package builds from source with a C compiler and an existing LuaJIT 2.1 build with GC64. Set …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://yearbingo.app/og-bingo.png" alt="Show HN: YearBingo – Time-locked 2027 bingo with server midnight reveal" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://yearbingo.app/">Show HN: YearBingo – Time-locked 2027 bingo with server midnight reveal</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by wanyao0128 · yearbingo.app · <a class="discuss" href="https://news.ycombinator.com/item?id=51081372">discuss</a>
+    </p>
+<p class="lede">1. Name card · 2. Friends fill secretly · 3. Scratch Jan 1 Pick a free editorial theme in 10 seconds — zero login or app needed. Share to your group chat or post your 9:16 Story pic with your 6-letter code. Every friend fills up to 2 squares, sealed server-side under gold foil. Earn free early scratches as friends join — then unlock everything at midnight. Yes. Every sealed prediction is protected by a true server-side time-lock in your local timezone. Locked predictions are never sent to the browser before midnight Jan 1, 2027 unless you earn a free early scratch or unlock early. You earn your first free early scratch as soon as 1 friend fills a square, and another free scratch for every 3 additional unique friends (1st, 4th, 7th, 10th friend, and so on). No login or app download is …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://repository-images.githubusercontent.com/1156761978/071f9987-1107-43b8-a054-1aef7ddc4f18" alt="Show HN: UPL+ v3.4 – C99/WASM polyglot layer with 51–77 KB zero-SDK GPU demos" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://github.com/cyberenigma-lgtm/UNIVERSAL-POLYGLOT-LAYER-UPL">Show HN: UPL+ v3.4 – C99/WASM polyglot layer with 51–77 KB zero-SDK GPU demos</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by neuroosgenesis · github.com · <a class="discuss" href="https://news.ycombinator.com/item?id=51085525">discuss</a>
+    </p>
+<p class="lede">The lightweight polyglot coexistence layer — 13 human languages, deterministic ANSI C99, native FFI, and 83.7 KB WebAssembly. UPL+ was not created to force everything into English or replace your languages — it is the optimization layer that lets them all coexist and compile to the same clean C99/WASM binary. Author: José Manuel Moreno ( Noxferion ) · Version: 3.4.0 (published — active work on v3.5-beta ) Open Core Licensing (see LICENSE &amp; NOTICE.md ): All code in this repository — the compiler ( compiler/ ), c2upl transpiler, upl_lsp server, upl_pm package manager, COMP-3 BCD decimal runtime ( compiler/runtime/upl_comp3.c ), and standard library ( modules/std/ ) — is Open Source under the Apache License 2.0 . Brand names/logos ( assets/ ) and separate commercial engines excluded from …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://www.oasiswww.com/assets/og-card.png" alt="Show HN: A browser engine in JavaScript for Node.js, no Chromium, 41k WPT passes" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://www.oasiswww.com">Show HN: A browser engine in JavaScript for Node.js, no Chromium, 41k WPT passes</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by zhxiaoliang · oasiswww.com · <a class="discuss" href="https://news.ycombinator.com/item?id=51087381">discuss</a>
+    </p>
+<p class="lede">Not Chromium. Not WebKit. Not Gecko. Not even if we wanted to. In 2009, Node.js separated JavaScript from the browser. In 2026, Oasis separates the Web itself from the browser. Not another Chromium wrapper. A ground-up JavaScript browser engine that makes the entire Web an npm install . Not another Chromium wrapper claiming to be better than Chrome. Not another headless browser claiming to be faster than Chrome when it can’t even render a page. An independently implemented, standards-driven browser engine. A programmable Web runtime that yanks the Web out of the browser. Because it has become the language of AI. Because AI should tap the full power of the Web. With the experimental Passport Office, your app can keep session cookies in memory while it replaces a browser. PDF clusters …</p>  </article>
+  <article class="story">
+<img class="thumb" src="https://opengraph.githubassets.com/4dcc1684236e5eb851d3b9ea4f5c19a77951f77646dc76dcb20fecb2f6ef94a8/MathieuBordere/dines" alt="Show HN: Dines - A formally verified recursive DNS resolver" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">    <h3 class="headline"><a href="https://github.com/MathieuBordere/dines">Show HN: Dines - A formally verified recursive DNS resolver</a></h3>
+    <p class="dateline"><span class="badge">HN</span>      4 points · by letmetweakit · github.com · <a class="discuss" href="https://news.ycombinator.com/item?id=51088681">discuss</a>
+    </p>
+<p class="lede">A recursive DNS resolver that validates DNSSEC, with machine-checked proofs that it keeps its main rules. Written from scratch for a home network, in Rattle , a language that looks like Rust and has proofs down to the program&#39;s bytes. This is an experiment. It has answered the lookups of one home since 28 December 2026, and that is all the practice it has. Rattle itself is an unmaintained research preview without a security audit. A resolver reads packets from strangers all day, and your whole network believes what it says. Most of the common ones are written in C or C++, where one mistake in a parser can hand over the machine. In dines, no packet can cause a panic, and an answer is only marked as secure if a chain of valid signatures leads to it from a trust anchor. A proof checker has …</p>  </article>
+    </div>
+  </section>
+
+  <nav class="pagination" aria-label="Pages">
+<a class="pg-arrow" href="2026-12-28-p7.html">‹</a><a href="2026-12-28.html">1</a><a href="2026-12-28-p2.html">2</a><a href="2026-12-28-p3.html">3</a><a href="2026-12-28-p4.html">4</a><a href="2026-12-28-p5.html">5</a><a href="2026-12-28-p6.html">6</a><a href="2026-12-28-p7.html">7</a><span class="pg-current">8</span>
+<a href="2026-12-28-p9.html">9</a><a class="pg-arrow" href="2026-12-28-p9.html">›</a>  </nav>
+
+
+  <footer>
+    <p>Assembled automatically each day from <a href="https://news.ycombinator.com/">Hacker News</a> and <a href="https://lobste.rs/">lobste.rs</a>. Not affiliated with either.</p>
+    <p>135 stories · 4 cross-posts merged · 116 excerpts · 67 images</p>
+    <p><a href="https://github.com/JoaoCostaIFG/log-tail">Source code</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
